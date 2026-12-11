@@ -1,15 +1,5 @@
 [
   {
-    "namePrefix": "@next/swc-",
-    "version": "16.4.2",
-    "license": "MIT",
-    "releaseEvidence": "https://api.github.com/repos/vercel/next.js/git/ref/tags/v16.4.2",
-    "sources": ["https://raw.githubusercontent.com/vercel/next.js/2864b1772c37242a9b40ab4d366eb7d368c2a070/license.md"],
-    "reason": "Platform binaries identify vercel/next.js as their source repository. The v16.4.2 tag resolves to this commit; the project's original MIT grant matches the package declaration. These binaries are build tools for the static export, not browser assets.",
-    "reviewedBy": "Codex",
-    "reviewedAt": "2026-11-14"
-  },
-  {
     "namePrefix": "@rolldown/binding-",
     "version": "1.2.14",
     "license": "MIT",
