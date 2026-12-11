@@ -597,9 +597,23 @@
     "files": [
       {
         "file": "license.md",
-        "sha256": "ee765244e2d59f5234d474f62e0766fa0c8b99af967fdd4c0cb8dcb0c76ea224"
+        "sha256": "ee765244e2d59f5234d474f62e0766fa0c8b99af967fdd4c0cb8dcb0c76ea224",
+        "source": "https://raw.githubusercontent.com/vercel/next.js/22ab07987c4de8e903097dd651c3a8ee99816a2a/license.md"
       }
-    ]
+    ],
+    "upstreamReview": {
+      "namePrefix": "@next/swc-",
+      "version": "16.5.1",
+      "license": "MIT",
+      "releaseEvidence": "https://api.github.com/repos/vercel/next.js/git/ref/tags/v16.5.1",
+      "sources": [
+        "https://raw.githubusercontent.com/vercel/next.js/22ab07987c4de8e903097dd651c3a8ee99816a2a/license.md"
+      ],
+      "verifyShippedNotice": true,
+      "reason": "The platform packages identify vercel/next.js as their source repository. The v16.5.1 tag resolves to the pinned commit, and its MIT license matches the notice shipped in each integrity-verified npm archive. These binaries are build tools for the static export.",
+      "reviewedBy": "Codex",
+      "reviewedAt": "2026-12-11"
+    }
   },
   {
     "name": "@next/swc-darwin-x64",
@@ -611,9 +625,23 @@
     "files": [
       {
         "file": "license.md",
-        "sha256": "ee765244e2d59f5234d474f62e0766fa0c8b99af967fdd4c0cb8dcb0c76ea224"
+        "sha256": "ee765244e2d59f5234d474f62e0766fa0c8b99af967fdd4c0cb8dcb0c76ea224",
+        "source": "https://raw.githubusercontent.com/vercel/next.js/22ab07987c4de8e903097dd651c3a8ee99816a2a/license.md"
       }
-    ]
+    ],
+    "upstreamReview": {
+      "namePrefix": "@next/swc-",
+      "version": "16.5.1",
+      "license": "MIT",
+      "releaseEvidence": "https://api.github.com/repos/vercel/next.js/git/ref/tags/v16.5.1",
+      "sources": [
+        "https://raw.githubusercontent.com/vercel/next.js/22ab07987c4de8e903097dd651c3a8ee99816a2a/license.md"
+      ],
+      "verifyShippedNotice": true,
+      "reason": "The platform packages identify vercel/next.js as their source repository. The v16.5.1 tag resolves to the pinned commit, and its MIT license matches the notice shipped in each integrity-verified npm archive. These binaries are build tools for the static export.",
+      "reviewedBy": "Codex",
+      "reviewedAt": "2026-12-11"
+    }
   },
   {
     "name": "@next/swc-linux-arm64-gnu",
@@ -625,9 +653,23 @@
     "files": [
       {
         "file": "license.md",
-        "sha256": "ee765244e2d59f5234d474f62e0766fa0c8b99af967fdd4c0cb8dcb0c76ea224"
+        "sha256": "ee765244e2d59f5234d474f62e0766fa0c8b99af967fdd4c0cb8dcb0c76ea224",
+        "source": "https://raw.githubusercontent.com/vercel/next.js/22ab07987c4de8e903097dd651c3a8ee99816a2a/license.md"
       }
-    ]
+    ],
+    "upstreamReview": {
+      "namePrefix": "@next/swc-",
+      "version": "16.5.1",
+      "license": "MIT",
+      "releaseEvidence": "https://api.github.com/repos/vercel/next.js/git/ref/tags/v16.5.1",
+      "sources": [
+        "https://raw.githubusercontent.com/vercel/next.js/22ab07987c4de8e903097dd651c3a8ee99816a2a/license.md"
+      ],
+      "verifyShippedNotice": true,
+      "reason": "The platform packages identify vercel/next.js as their source repository. The v16.5.1 tag resolves to the pinned commit, and its MIT license matches the notice shipped in each integrity-verified npm archive. These binaries are build tools for the static export.",
+      "reviewedBy": "Codex",
+      "reviewedAt": "2026-12-11"
+    }
   },
   {
     "name": "@next/swc-linux-arm64-musl",
@@ -639,9 +681,23 @@
     "files": [
       {
         "file": "license.md",
-        "sha256": "ee765244e2d59f5234d474f62e0766fa0c8b99af967fdd4c0cb8dcb0c76ea224"
+        "sha256": "ee765244e2d59f5234d474f62e0766fa0c8b99af967fdd4c0cb8dcb0c76ea224",
+        "source": "https://raw.githubusercontent.com/vercel/next.js/22ab07987c4de8e903097dd651c3a8ee99816a2a/license.md"
       }
-    ]
+    ],
+    "upstreamReview": {
+      "namePrefix": "@next/swc-",
+      "version": "16.5.1",
+      "license": "MIT",
+      "releaseEvidence": "https://api.github.com/repos/vercel/next.js/git/ref/tags/v16.5.1",
+      "sources": [
+        "https://raw.githubusercontent.com/vercel/next.js/22ab07987c4de8e903097dd651c3a8ee99816a2a/license.md"
+      ],
+      "verifyShippedNotice": true,
+      "reason": "The platform packages identify vercel/next.js as their source repository. The v16.5.1 tag resolves to the pinned commit, and its MIT license matches the notice shipped in each integrity-verified npm archive. These binaries are build tools for the static export.",
+      "reviewedBy": "Codex",
+      "reviewedAt": "2026-12-11"
+    }
   },
   {
     "name": "@next/swc-linux-x64-gnu",
@@ -653,9 +709,23 @@
     "files": [
       {
         "file": "license.md",
-        "sha256": "ee765244e2d59f5234d474f62e0766fa0c8b99af967fdd4c0cb8dcb0c76ea224"
+        "sha256": "ee765244e2d59f5234d474f62e0766fa0c8b99af967fdd4c0cb8dcb0c76ea224",
+        "source": "https://raw.githubusercontent.com/vercel/next.js/22ab07987c4de8e903097dd651c3a8ee99816a2a/license.md"
       }
-    ]
+    ],
+    "upstreamReview": {
+      "namePrefix": "@next/swc-",
+      "version": "16.5.1",
+      "license": "MIT",
+      "releaseEvidence": "https://api.github.com/repos/vercel/next.js/git/ref/tags/v16.5.1",
+      "sources": [
+        "https://raw.githubusercontent.com/vercel/next.js/22ab07987c4de8e903097dd651c3a8ee99816a2a/license.md"
+      ],
+      "verifyShippedNotice": true,
+      "reason": "The platform packages identify vercel/next.js as their source repository. The v16.5.1 tag resolves to the pinned commit, and its MIT license matches the notice shipped in each integrity-verified npm archive. These binaries are build tools for the static export.",
+      "reviewedBy": "Codex",
+      "reviewedAt": "2026-12-11"
+    }
   },
   {
     "name": "@next/swc-linux-x64-musl",
@@ -667,9 +737,23 @@
     "files": [
       {
         "file": "license.md",
-        "sha256": "ee765244e2d59f5234d474f62e0766fa0c8b99af967fdd4c0cb8dcb0c76ea224"
+        "sha256": "ee765244e2d59f5234d474f62e0766fa0c8b99af967fdd4c0cb8dcb0c76ea224",
+        "source": "https://raw.githubusercontent.com/vercel/next.js/22ab07987c4de8e903097dd651c3a8ee99816a2a/license.md"
       }
-    ]
+    ],
+    "upstreamReview": {
+      "namePrefix": "@next/swc-",
+      "version": "16.5.1",
+      "license": "MIT",
+      "releaseEvidence": "https://api.github.com/repos/vercel/next.js/git/ref/tags/v16.5.1",
+      "sources": [
+        "https://raw.githubusercontent.com/vercel/next.js/22ab07987c4de8e903097dd651c3a8ee99816a2a/license.md"
+      ],
+      "verifyShippedNotice": true,
+      "reason": "The platform packages identify vercel/next.js as their source repository. The v16.5.1 tag resolves to the pinned commit, and its MIT license matches the notice shipped in each integrity-verified npm archive. These binaries are build tools for the static export.",
+      "reviewedBy": "Codex",
+      "reviewedAt": "2026-12-11"
+    }
   },
   {
     "name": "@next/swc-win32-arm64-msvc",
@@ -681,9 +765,23 @@
     "files": [
       {
         "file": "license.md",
-        "sha256": "ee765244e2d59f5234d474f62e0766fa0c8b99af967fdd4c0cb8dcb0c76ea224"
+        "sha256": "ee765244e2d59f5234d474f62e0766fa0c8b99af967fdd4c0cb8dcb0c76ea224",
+        "source": "https://raw.githubusercontent.com/vercel/next.js/22ab07987c4de8e903097dd651c3a8ee99816a2a/license.md"
       }
-    ]
+    ],
+    "upstreamReview": {
+      "namePrefix": "@next/swc-",
+      "version": "16.5.1",
+      "license": "MIT",
+      "releaseEvidence": "https://api.github.com/repos/vercel/next.js/git/ref/tags/v16.5.1",
+      "sources": [
+        "https://raw.githubusercontent.com/vercel/next.js/22ab07987c4de8e903097dd651c3a8ee99816a2a/license.md"
+      ],
+      "verifyShippedNotice": true,
+      "reason": "The platform packages identify vercel/next.js as their source repository. The v16.5.1 tag resolves to the pinned commit, and its MIT license matches the notice shipped in each integrity-verified npm archive. These binaries are build tools for the static export.",
+      "reviewedBy": "Codex",
+      "reviewedAt": "2026-12-11"
+    }
   },
   {
     "name": "@next/swc-win32-x64-msvc",
@@ -695,9 +793,23 @@
     "files": [
       {
         "file": "license.md",
-        "sha256": "ee765244e2d59f5234d474f62e0766fa0c8b99af967fdd4c0cb8dcb0c76ea224"
+        "sha256": "ee765244e2d59f5234d474f62e0766fa0c8b99af967fdd4c0cb8dcb0c76ea224",
+        "source": "https://raw.githubusercontent.com/vercel/next.js/22ab07987c4de8e903097dd651c3a8ee99816a2a/license.md"
       }
-    ]
+    ],
+    "upstreamReview": {
+      "namePrefix": "@next/swc-",
+      "version": "16.5.1",
+      "license": "MIT",
+      "releaseEvidence": "https://api.github.com/repos/vercel/next.js/git/ref/tags/v16.5.1",
+      "sources": [
+        "https://raw.githubusercontent.com/vercel/next.js/22ab07987c4de8e903097dd651c3a8ee99816a2a/license.md"
+      ],
+      "verifyShippedNotice": true,
+      "reason": "The platform packages identify vercel/next.js as their source repository. The v16.5.1 tag resolves to the pinned commit, and its MIT license matches the notice shipped in each integrity-verified npm archive. These binaries are build tools for the static export.",
+      "reviewedBy": "Codex",
+      "reviewedAt": "2026-12-11"
+    }
   },
   {
     "name": "@rolldown/binding-android-arm-eabi",

@@ -42,6 +42,25 @@ describe("AGPL compatibility policy", () => {
     const reviews = JSON.parse(await readFile(new URL("../scripts/license-reviews.json", import.meta.url), "utf8"));
     expect(() => validateReviews(reviews)).not.toThrow();
   });
+  it("records version-specific upstream provenance for every archived SWC binding", async () => {
+    const [lock, reviews, evidence] = await Promise.all(
+      ["package-lock.json", "scripts/optional-license-upstreams.json", "scripts/optional-license-evidence.json"]
+        .map(async (file) => JSON.parse(await readFile(new URL(`../${file}`, import.meta.url), "utf8"))),
+    );
+    const locations = Object.keys(lock.packages).filter((location) => location.startsWith("node_modules/@next/swc-"));
+    expect(locations.length).toBeGreaterThan(0);
+    for (const location of locations) {
+      const { version } = lock.packages[location];
+      const review = reviews.find((item: { namePrefix?: string; version: string }) => item.namePrefix === "@next/swc-" && item.version === version);
+      expect(review).toMatchObject({ verifyShippedNotice: true, releaseEvidence: `https://api.github.com/repos/vercel/next.js/git/ref/tags/v${version}` });
+      const [source] = review.sources;
+      expect(source).toMatch(/^https:\/\/raw\.githubusercontent\.com\/vercel\/next\.js\/[a-f0-9]{40}\/license\.md$/);
+      expect(evidence.find((item: { location: string }) => item.location === location)).toMatchObject({
+        upstreamReview: review,
+        files: expect.arrayContaining([expect.objectContaining({ file: "license.md", source })]),
+      });
+    }
+  });
   it("keeps HEIC/runtime reviews visible and requires all other dependencies to pass", async () => {
     const reviews = JSON.parse(await readFile(new URL("../scripts/license-reviews.json", import.meta.url), "utf8"));
     const entries = await collectLicenses();

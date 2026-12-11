@@ -4,6 +4,7 @@ import { spawnSync } from "node:child_process";
 import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { isDeepStrictEqual } from "node:util";
 import { archivedOptionalNotices, sha256, validateLicenseDeclaration } from "./optional-license-evidence.mjs";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
@@ -28,8 +29,14 @@ async function main() {
   try {
     for (const [location, info] of Object.entries(lock.packages).filter(([location, info]) => location && info.optional)) {
       const name = location.split("node_modules/").at(-1);
-      if ((await archivedOptionalNotices(root, location, info, previous)).length) {
-        records.push(previous.find((record) => record.location === location));
+      const upstream = upstreams.find((item) => (item.name ? name === item.name : name.startsWith(item.namePrefix)) && item.version === info.version && item.license === info.license);
+      const prior = previous.find((record) => record.location === location);
+      const hasRequiredSource = !upstream?.verifyShippedNotice || (
+        isDeepStrictEqual(prior?.upstreamReview, upstream) &&
+        upstream.sources.every((source) => prior.files?.some((file) => file.source === source))
+      );
+      if (hasRequiredSource && (await archivedOptionalNotices(root, location, info, previous)).length) {
+        records.push(prior);
         continue;
       }
       if (!info.resolved?.startsWith("https://registry.npmjs.org/")) throw new Error(`Unsupported tarball source: ${location}`);
@@ -57,8 +64,7 @@ async function main() {
         await writeFile(path.join(directory, `${hash}.txt`), text);
         files.push({ file: member.slice("package/".length), sha256: hash });
       }
-      const upstream = upstreams.find((item) => (item.name ? name === item.name : name.startsWith(item.namePrefix)) && item.version === info.version && item.license === info.license);
-      if (!files.length && upstream) {
+      if (upstream && (!files.length || upstream.verifyShippedNotice)) {
         for (const source of upstream.sources) {
           if (!/^https:\/\/raw\.githubusercontent\.com\/[^/]+\/[^/]+\/[a-f0-9]{40}\//.test(source)) throw new Error(`Unpinned upstream: ${source}`);
           const response = await fetch(source, { signal: AbortSignal.timeout(30_000) });
@@ -66,8 +72,15 @@ async function main() {
           const data = Buffer.from(await response.arrayBuffer());
           if (upstream.kind === "license-declaration") validateLicenseDeclaration(data, name, info);
           const hash = sha256(data);
+          const filename = source.split("/").at(-1);
+          if (upstream.verifyShippedNotice) {
+            const shipped = files.find((file) => file.file === filename && file.sha256 === hash);
+            if (!shipped) throw new Error(`Shipped notice does not match pinned upstream: ${location}/${filename}`);
+            shipped.source = source;
+            continue;
+          }
           await writeFile(path.join(directory, `${hash}.txt`), data);
-          files.push({ file: source.split("/").at(-1), sha256: hash, source, ...(upstream.kind ? { kind: upstream.kind } : {}) });
+          files.push({ file: filename, sha256: hash, source, ...(upstream.kind ? { kind: upstream.kind } : {}) });
         }
       }
       if (!files.length) {

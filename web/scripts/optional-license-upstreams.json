@@ -1,5 +1,16 @@
 [
   {
+    "namePrefix": "@next/swc-",
+    "version": "16.5.1",
+    "license": "MIT",
+    "releaseEvidence": "https://api.github.com/repos/vercel/next.js/git/ref/tags/v16.5.1",
+    "sources": ["https://raw.githubusercontent.com/vercel/next.js/22ab07987c4de8e903097dd651c3a8ee99816a2a/license.md"],
+    "verifyShippedNotice": true,
+    "reason": "The platform packages identify vercel/next.js as their source repository. The v16.5.1 tag resolves to the pinned commit, and its MIT license matches the notice shipped in each integrity-verified npm archive. These binaries are build tools for the static export.",
+    "reviewedBy": "Codex",
+    "reviewedAt": "2026-12-11"
+  },
+  {
     "namePrefix": "@rolldown/binding-",
     "version": "1.2.14",
     "license": "MIT",
