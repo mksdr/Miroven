@@ -3,6 +3,7 @@ import { mkdtemp, mkdir, writeFile, rm, readFile, copyFile } from "node:fs/promi
 import { spawnSync } from "node:child_process";
 import os from "node:os";
 import path from "node:path";
+import { pathToFileURL } from "node:url";
 import { assessLicense, parseExpression, applyReview, validateReviews } from "../scripts/license-policy.mjs";
 import { collectLicenses } from "../scripts/collect-licenses.mjs";
 import { checkEntries } from "../scripts/check-licenses.mjs";
@@ -55,9 +56,11 @@ describe("AGPL compatibility policy", () => {
       expect(review).toMatchObject({ verifyShippedNotice: true, releaseEvidence: `https://api.github.com/repos/vercel/next.js/git/ref/tags/v${version}` });
       const [source] = review.sources;
       expect(source).toMatch(/^https:\/\/raw\.githubusercontent\.com\/vercel\/next\.js\/[a-f0-9]{40}\/license\.md$/);
+      const pinnedHash = review.sourceSha256?.[source];
+      expect(pinnedHash).toMatch(/^[a-f0-9]{64}$/);
       expect(evidence.find((item: { location: string }) => item.location === location)).toMatchObject({
         upstreamReview: review,
-        files: expect.arrayContaining([expect.objectContaining({ file: "license.md", source })]),
+        files: expect.arrayContaining([expect.objectContaining({ file: "license.md", source, sha256: pinnedHash })]),
       });
     }
   });
@@ -129,6 +132,36 @@ describe("license collection and findings", () => {
   it("uses exact archived originals offline without pretending the package is installed", async () => {
     const { root, original, record } = await archiveFixture();
     expect(checkEntries(await collectLicenses(root)).find((entry: { name: string }) => entry.name === "other-platform")).toMatchObject({ installed: false, status: "pass", evidence: [original], source: record.resolved });
+  });
+  it("only reuses a reviewed shipped notice when its hash matches the upstream pin", async () => {
+    const { root, manifest, record } = await archiveFixture();
+    const source = `https://raw.githubusercontent.com/example/project/${"1".repeat(40)}/LICENSE`;
+    const upstream = {
+      name: record.name, version: record.version, license: record.license, sources: [source], verifyShippedNotice: true,
+      sourceSha256: { [source]: record.files[0].sha256 },
+    };
+    const scripts = ["archive-optional-licenses.mjs", "optional-license-evidence.mjs"];
+    const [archiver] = scripts.map((file) => path.join(root, "scripts", file));
+    const mockFetch = path.join(root, "mock-fetch.mjs");
+    await Promise.all([
+      ...scripts.map((file) => copyFile(new URL(`../scripts/${file}`, import.meta.url), path.join(root, "scripts", file))),
+      writeFile(path.join(root, "scripts/optional-license-upstreams.json"), JSON.stringify([upstream])),
+      writeFile(mockFetch, "globalThis.fetch = async () => new Response(null, { status: 503 });\n"),
+    ]);
+    const run = () => spawnSync(process.execPath, ["--import", pathToFileURL(mockFetch).href, archiver], { encoding: "utf8" });
+    const saveEvidence = (hash: string) => writeFile(manifest, JSON.stringify([{
+      ...record, upstreamReview: upstream, files: [{ file: "LICENSE", source, sha256: hash }],
+    }]));
+    await saveEvidence(record.files[0].sha256);
+    expect(run().status).toBe(0);
+
+    const changed = "Changed notice with a matching local hash\n";
+    const changedHash = sha256(changed);
+    await writeFile(path.join(root, "scripts/optional-license-sources", `${changedHash}.txt`), changed);
+    await saveEvidence(changedHash);
+    const result = run();
+    expect(result.status).toBe(1);
+    expect(result.stderr).toContain(`Download failed: ${record.resolved} (503)`);
   });
   it("accepts the exact upstream license declaration and rejects conflicting fields", () => {
     const declaration = { name: "example", version: "1.0.0", license: "MIT" };

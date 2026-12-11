@@ -33,7 +33,9 @@ async function main() {
       const prior = previous.find((record) => record.location === location);
       const hasRequiredSource = !upstream?.verifyShippedNotice || (
         isDeepStrictEqual(prior?.upstreamReview, upstream) &&
-        upstream.sources.every((source) => prior.files?.some((file) => file.source === source))
+        upstream.sources.every((source) => prior.files?.some((file) =>
+          file.source === source && file.file === path.posix.basename(source) && file.sha256 === upstream.sourceSha256?.[source]
+        ))
       );
       if (hasRequiredSource && (await archivedOptionalNotices(root, location, info, previous)).length) {
         records.push(prior);
@@ -74,6 +76,7 @@ async function main() {
           const hash = sha256(data);
           const filename = source.split("/").at(-1);
           if (upstream.verifyShippedNotice) {
+            if (hash !== upstream.sourceSha256?.[source]) throw new Error(`Upstream notice does not match reviewed SHA-256: ${source}`);
             const shipped = files.find((file) => file.file === filename && file.sha256 === hash);
             if (!shipped) throw new Error(`Shipped notice does not match pinned upstream: ${location}/${filename}`);
             shipped.source = source;
