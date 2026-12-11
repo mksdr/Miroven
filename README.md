@@ -14,7 +14,9 @@ A local-first personal journal that encrypts your entries and photos on your dev
 
 ## Get started
 
-Requires Node.js 22.13 or later and npm. CI and Docker builds use Node.js 24.22.1. From the repository root:
+Requires Node.js 22.13 or later and npm. CI and the application Docker build use Node.js 24.24.0. The HEIC native builder pins its Node.js 24.22.1 image by digest to reproduce the checked-in codec artifacts. See the [HEIC rebuild guide](tools/heic/README.md).
+
+Run these commands from the repository root.
 
 ```sh
 cd web
