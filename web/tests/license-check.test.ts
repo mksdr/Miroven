@@ -111,6 +111,24 @@ describe("license collection and findings", () => {
     const other = checkEntries(entries).find((entry: { name: string }) => entry.name === "other-platform");
     expect(other).toMatchObject({ installed: false, status: "incompatible", evidence: [] });
   });
+  it("includes the installed sharp-libvips licensing table when there is no standalone notice", async () => {
+    const root = await fixture();
+    const name = "@img/sharp-libvips-linux-x64";
+    const location = `node_modules/${name}`;
+    const directory = path.join(root, location);
+    const metadata = { name, version: "1.3.5", license: "LGPL-3.0-or-later" };
+    const lockPath = path.join(root, "package-lock.json");
+    const lock = JSON.parse(await readFile(lockPath, "utf8"));
+    lock.packages[location] = { ...metadata, optional: true };
+    await writeFile(lockPath, JSON.stringify(lock));
+    await mkdir(directory, { recursive: true });
+    await writeFile(path.join(directory, "package.json"), JSON.stringify(metadata));
+    const text = "# libvips\n\n## Licensing\n\n| Library | License |";
+    await writeFile(path.join(directory, "README.md"), text);
+    expect(await collectLicenses(root)).toContainEqual(expect.objectContaining({
+      name, installed: true, files: [{ file: "README.md", text }],
+    }));
+  });
   async function archiveFixture(license = "MIT") {
     const root = await fixture();
     const lockPath = path.join(root, "package-lock.json");
