@@ -25,11 +25,15 @@ texts: preserve that actual notice and retain the separate conditional-license
 manual review. Do not substitute sharp-libvips' Apache-licensed packaging scripts
 for its libraries' licenses.
 
-For SWC, Rolldown and UnRS platform bindings, the archives omit originals.
 `../optional-license-upstreams.json` records the reviewed release/source relation
 and original URLs pinned to full source commits. The manifest marks these as
-`upstreamReview`, with each file's `source`. Rolldown's referenced third-party
-notice is included. These source originals support the declared package license;
+`upstreamReview`, with each file's `source`. Rolldown and UnRS use this evidence
+when their archives omit originals. SWC 16.5.1 ships a license, and
+`verifyShippedNotice` requires it to match the pinned upstream original before
+recording the source. `archive-optional-licenses.mjs` reuses cached SWC evidence
+only when the notice matches the upstream SHA-256 pinned in `sourceSha256`.
+Rolldown's referenced third-party notice is included.
+These source originals support the declared package license;
 they are not a complete audit of every linked native dependency or distribution
 obligation. New versions require new source review; never silently use `main`.
 
@@ -42,8 +46,9 @@ This is a version-specific reviewed declaration, not a standalone MIT license
 text or an automatic fallback to arbitrary package metadata. HEIC library and
 runtime reviews are unchanged.
 
-The regular checker stays offline. Absent optional packages use these originals
-only on an exact inventory match. Missing/stale evidence keeps `review`; missing
+The regular checker stays offline. For absent optional packages, it requires an
+exact inventory match and verifies the notice against its hash in
+`optional-license-evidence.json`. Missing/stale evidence keeps `review`; missing
 or corrupt referenced text fails inspection. Existing compatibility rules and
 version-specific manual reviews still decide the result. Installed packages use
 their own metadata/notices, and public `/notice` still includes installed packages
@@ -68,10 +73,14 @@ LICENSE·COPYING·NOTICE·COPYRIGHT 원문은 npm 배포본에서 가져옵니�
 조건부 라이선스 수동 검토도 유지합니다. 빌드 스크립트 저장소의 Apache 라이선스를
 라이브러리 라이선스 대신 사용하지 않습니다.
 
-SWC·Rolldown·UnRS 플랫폼 바인딩은 배포본에 원문이 없습니다.
 `../optional-license-upstreams.json`에 검토한 릴리스·소스 관계와 전체 커밋 해시로 고정한
-원문 URL을 기록합니다. manifest의 `upstreamReview`와 파일별 `source`로 구별하며,
-Rolldown이 참조하는 타사 고지도 포함합니다. 이 근거는 패키지의 라이선스 선언을 뒷받침하며
+원문 URL을 기록합니다. manifest에는 `upstreamReview`와 파일별 `source`를 남깁니다.
+Rolldown과 UnRS는 배포본에 원문이 없을 때 이 근거를 사용합니다. SWC 16.5.1은 라이선스를
+동봉하며, `verifyShippedNotice`는 배포본 원문이 고정된 upstream 원문과 일치할 때만 출처를
+기록합니다. `archive-optional-licenses.mjs`는 보관된 SWC 고지의 해시가 `sourceSha256`에
+고정된 upstream 원문의 SHA-256과 일치할 때만 증빙을 재사용합니다. Rolldown이 참조하는
+타사 고지도 포함합니다.
+이 근거는 패키지의 라이선스 선언을 뒷받침하며
 모든 네이티브 의존성·배포 의무를 감사한 것은 아닙니다. 새 버전은 소스를 다시 검토하고
 `main` 원문으로 자동 대체하지 않습니다.
 
@@ -83,7 +92,8 @@ Rolldown이 참조하는 타사 고지도 포함합니다. 이 근거는 패키�
 MIT 전문이나 임의 메타데이터로의 자동 대체가 아닙니다. HEIC 라이브러리와 런타임 review는
 변경하지 않습니다.
 
-일반 검사는 계속 오프라인으로 동작합니다. 미설치 선택적 패키지의 목록 정보가 정확히
-일치할 때만 이 원문을 사용합니다. 근거가 없거나 오래되면 review를 유지하고, 참조한 파일의
-누락·손상은 검사 실패입니다. 호환성 규칙·버전별 수동 검토는 그대로 적용합니다.
+일반 검사는 오프라인으로 동작합니다. 미설치 선택적 패키지의 목록 정보가 정확히 일치해야
+하며, 고지는 `optional-license-evidence.json`에 기록된 해시로 검증합니다. 근거가 없거나
+오래되면 review를 유지하고, 참조한 파일의 누락·손상은 검사 실패입니다.
+호환성 규칙·버전별 수동 검토는 그대로 적용합니다.
 설치된 패키지는 설치본을 검사하며 공개 `/notice`에는 계속 설치된 패키지만 포함합니다.

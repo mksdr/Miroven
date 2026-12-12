@@ -66,6 +66,13 @@ export async function collectLicenses(root = webRoot) {
     if (installed && installed.version !== info.version) throw new Error(`Version mismatch: ${location}`);
     const name = installed?.name ?? location.split("node_modules/").at(-1);
     const files = installed ? await licenseFiles(directory) : await archivedOptionalNotices(root, location, info, optionalEvidence);
+    if (installed && !files.length && name.startsWith("@img/sharp-libvips-")) {
+      const readme = await readFile(path.join(directory, "README.md"), "utf8").catch((error) => {
+        if (error.code === "ENOENT") return "";
+        throw error;
+      });
+      if (/^## Licensing\s*$/m.test(readme)) files.push({ file: "README.md", text: readme.trim() });
+    }
     const bundledNotices = [];
     for (const subdirectory of !installed ? [] : name === "next" ? ["dist/compiled"] : name === "@jsquash/webp" ? ["codec"] : []) {
       for (const notice of await licenseFiles(path.join(directory, subdirectory), true)) bundledNotices.push({ ...notice, file: `${subdirectory}/${notice.file}` });
