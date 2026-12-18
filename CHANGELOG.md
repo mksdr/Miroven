@@ -2,6 +2,13 @@
 
 Future releases are generated from Conventional Commits.
 
+## [1.3.3](https://github.com/mksdr/Miroven/compare/v1.3.2...v1.3.3) (2026-12-18)
+
+
+### Bug Fixes
+
+* **deps-dev:** patch Vite development server RCE ([#52](https://github.com/mksdr/Miroven/issues/52)) ([85d2337](https://github.com/mksdr/Miroven/commit/85d2337b032d7d3f918da8d51fd93600d4bcef43))
+
 ## [1.3.2](https://github.com/mksdr/Miroven/compare/v1.3.1...v1.3.2) (2026-11-19)
 
 
