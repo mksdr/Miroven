@@ -838,496 +838,637 @@
   {
     "name": "@rolldown/binding-android-arm-eabi",
     "location": "node_modules/@rolldown/binding-android-arm-eabi",
-    "version": "1.2.14",
+    "version": "1.2.19",
     "license": "MIT",
-    "resolved": "https://registry.npmjs.org/@rolldown/binding-android-arm-eabi/-/binding-android-arm-eabi-1.2.14.tgz",
-    "integrity": "sha512-aWR+XKH9+rW7m5fWq/5360J3mHycrx/o6xZM2DQFdJnTMdyP7/WzxPjhtLbVWdKo2y612/4U1bWqb3HQhiF7vg==",
+    "resolved": "https://registry.npmjs.org/@rolldown/binding-android-arm-eabi/-/binding-android-arm-eabi-1.2.19.tgz",
+    "integrity": "sha512-e+Ebe0WT+9tbXmNKPIiC8YrWAHYwug3m6i4p3rZGGulfZri1jtI4HslT+OZnFf/OIHowWF71DTlHwXBP2SiA7A==",
     "files": [
       {
         "file": "LICENSE",
         "sha256": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734",
-        "source": "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/LICENSE"
+        "source": "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/LICENSE"
       },
       {
         "file": "THIRD-PARTY-LICENSE",
         "sha256": "a877291d800ed43692f3f9ae09d8e01cc6f7293ad39d43896059c188ffbb8b7c",
-        "source": "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/THIRD-PARTY-LICENSE"
+        "source": "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/THIRD-PARTY-LICENSE"
       }
     ],
     "upstreamReview": {
       "namePrefix": "@rolldown/binding-",
-      "version": "1.2.14",
+      "version": "1.2.19",
       "license": "MIT",
-      "releaseEvidence": "https://api.github.com/repos/rolldown/rolldown/git/ref/tags/v1.2.14",
+      "releaseEvidence": "https://api.github.com/repos/rolldown/rolldown/git/ref/tags/v1.2.19",
       "sources": [
-        "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/LICENSE",
-        "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/THIRD-PARTY-LICENSE"
+        "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/LICENSE",
+        "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/THIRD-PARTY-LICENSE"
       ],
-      "reason": "Platform bindings belong to rolldown/rolldown at the v1.2.14 release commit. Preserve both its MIT original and the referenced third-party notice. These are Vitest/Vite development dependencies.",
+      "reason": "Platform bindings belong to rolldown/rolldown at the v1.2.19 release commit. Preserve both its MIT original and the referenced third-party notice. These are Vitest/Vite development dependencies.",
       "reviewedBy": "Codex",
-      "reviewedAt": "2026-11-14"
+      "reviewedAt": "2026-12-18"
     }
   },
   {
     "name": "@rolldown/binding-android-arm64",
     "location": "node_modules/@rolldown/binding-android-arm64",
-    "version": "1.2.14",
+    "version": "1.2.19",
     "license": "MIT",
-    "resolved": "https://registry.npmjs.org/@rolldown/binding-android-arm64/-/binding-android-arm64-1.2.14.tgz",
-    "integrity": "sha512-QiVxHofl6A8lQU7WAtOUY4QMVZXohxwz7WJJoeh8NBEUyKfIkMRKhYyq8az/1RypNiIXzNTtiS6KwHz0erxYRQ==",
+    "resolved": "https://registry.npmjs.org/@rolldown/binding-android-arm64/-/binding-android-arm64-1.2.19.tgz",
+    "integrity": "sha512-hOombrTJ+szt2ciEzS7oCA78lMPBgF5UMQWCJIyNfnrI7GLl8HYoFqCnpL2gcPOaXMqryGCU5ExdQKyDDcC+yA==",
     "files": [
       {
         "file": "LICENSE",
         "sha256": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734",
-        "source": "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/LICENSE"
+        "source": "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/LICENSE"
       },
       {
         "file": "THIRD-PARTY-LICENSE",
         "sha256": "a877291d800ed43692f3f9ae09d8e01cc6f7293ad39d43896059c188ffbb8b7c",
-        "source": "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/THIRD-PARTY-LICENSE"
+        "source": "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/THIRD-PARTY-LICENSE"
       }
     ],
     "upstreamReview": {
       "namePrefix": "@rolldown/binding-",
-      "version": "1.2.14",
+      "version": "1.2.19",
       "license": "MIT",
-      "releaseEvidence": "https://api.github.com/repos/rolldown/rolldown/git/ref/tags/v1.2.14",
+      "releaseEvidence": "https://api.github.com/repos/rolldown/rolldown/git/ref/tags/v1.2.19",
       "sources": [
-        "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/LICENSE",
-        "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/THIRD-PARTY-LICENSE"
+        "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/LICENSE",
+        "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/THIRD-PARTY-LICENSE"
       ],
-      "reason": "Platform bindings belong to rolldown/rolldown at the v1.2.14 release commit. Preserve both its MIT original and the referenced third-party notice. These are Vitest/Vite development dependencies.",
+      "reason": "Platform bindings belong to rolldown/rolldown at the v1.2.19 release commit. Preserve both its MIT original and the referenced third-party notice. These are Vitest/Vite development dependencies.",
       "reviewedBy": "Codex",
-      "reviewedAt": "2026-11-14"
+      "reviewedAt": "2026-12-18"
     }
   },
   {
     "name": "@rolldown/binding-darwin-arm64",
     "location": "node_modules/@rolldown/binding-darwin-arm64",
-    "version": "1.2.14",
+    "version": "1.2.19",
     "license": "MIT",
-    "resolved": "https://registry.npmjs.org/@rolldown/binding-darwin-arm64/-/binding-darwin-arm64-1.2.14.tgz",
-    "integrity": "sha512-lTQOzHuBIooh3jIr5XINQkjPGEuGy+Dsy0meXDr6Sjty0b99kYgGh4uBC/8mJX1T0kC8d6S0aPP1Y+bHkh6aBw==",
+    "resolved": "https://registry.npmjs.org/@rolldown/binding-darwin-arm64/-/binding-darwin-arm64-1.2.19.tgz",
+    "integrity": "sha512-XoMA2pwCKGTQzUjPgtRwkedH4WmXhdIPKT6l6oOxd1PUbNodGI6DcBekgN7EC//+x3pfBYX/qL1gNmZAqivw5g==",
     "files": [
       {
         "file": "LICENSE",
         "sha256": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734",
-        "source": "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/LICENSE"
+        "source": "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/LICENSE"
       },
       {
         "file": "THIRD-PARTY-LICENSE",
         "sha256": "a877291d800ed43692f3f9ae09d8e01cc6f7293ad39d43896059c188ffbb8b7c",
-        "source": "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/THIRD-PARTY-LICENSE"
+        "source": "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/THIRD-PARTY-LICENSE"
       }
     ],
     "upstreamReview": {
       "namePrefix": "@rolldown/binding-",
-      "version": "1.2.14",
+      "version": "1.2.19",
       "license": "MIT",
-      "releaseEvidence": "https://api.github.com/repos/rolldown/rolldown/git/ref/tags/v1.2.14",
+      "releaseEvidence": "https://api.github.com/repos/rolldown/rolldown/git/ref/tags/v1.2.19",
       "sources": [
-        "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/LICENSE",
-        "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/THIRD-PARTY-LICENSE"
+        "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/LICENSE",
+        "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/THIRD-PARTY-LICENSE"
       ],
-      "reason": "Platform bindings belong to rolldown/rolldown at the v1.2.14 release commit. Preserve both its MIT original and the referenced third-party notice. These are Vitest/Vite development dependencies.",
+      "reason": "Platform bindings belong to rolldown/rolldown at the v1.2.19 release commit. Preserve both its MIT original and the referenced third-party notice. These are Vitest/Vite development dependencies.",
       "reviewedBy": "Codex",
-      "reviewedAt": "2026-11-14"
+      "reviewedAt": "2026-12-18"
     }
   },
   {
     "name": "@rolldown/binding-darwin-x64",
     "location": "node_modules/@rolldown/binding-darwin-x64",
-    "version": "1.2.14",
+    "version": "1.2.19",
     "license": "MIT",
-    "resolved": "https://registry.npmjs.org/@rolldown/binding-darwin-x64/-/binding-darwin-x64-1.2.14.tgz",
-    "integrity": "sha512-hyMKEGatjmBYCs/Q4sbIcL/GqpFEqsX3wc+HYVQ/85A4rxc1o7rPm4DUI4GV4k/h0ITddwFSGpqQunI14GXjTA==",
+    "resolved": "https://registry.npmjs.org/@rolldown/binding-darwin-x64/-/binding-darwin-x64-1.2.19.tgz",
+    "integrity": "sha512-zo8EsSSwMZCY/e+fRnGaX02YGgvJD0yvhNi/9hpGPA2MJ9ZF8dPCw75UGfpI6OpQ/myR/dIYmogRvqiZD0TrXg==",
     "files": [
       {
         "file": "LICENSE",
         "sha256": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734",
-        "source": "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/LICENSE"
+        "source": "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/LICENSE"
       },
       {
         "file": "THIRD-PARTY-LICENSE",
         "sha256": "a877291d800ed43692f3f9ae09d8e01cc6f7293ad39d43896059c188ffbb8b7c",
-        "source": "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/THIRD-PARTY-LICENSE"
+        "source": "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/THIRD-PARTY-LICENSE"
       }
     ],
     "upstreamReview": {
       "namePrefix": "@rolldown/binding-",
-      "version": "1.2.14",
+      "version": "1.2.19",
       "license": "MIT",
-      "releaseEvidence": "https://api.github.com/repos/rolldown/rolldown/git/ref/tags/v1.2.14",
+      "releaseEvidence": "https://api.github.com/repos/rolldown/rolldown/git/ref/tags/v1.2.19",
       "sources": [
-        "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/LICENSE",
-        "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/THIRD-PARTY-LICENSE"
+        "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/LICENSE",
+        "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/THIRD-PARTY-LICENSE"
       ],
-      "reason": "Platform bindings belong to rolldown/rolldown at the v1.2.14 release commit. Preserve both its MIT original and the referenced third-party notice. These are Vitest/Vite development dependencies.",
+      "reason": "Platform bindings belong to rolldown/rolldown at the v1.2.19 release commit. Preserve both its MIT original and the referenced third-party notice. These are Vitest/Vite development dependencies.",
       "reviewedBy": "Codex",
-      "reviewedAt": "2026-11-14"
+      "reviewedAt": "2026-12-18"
     }
   },
   {
     "name": "@rolldown/binding-freebsd-x64",
     "location": "node_modules/@rolldown/binding-freebsd-x64",
-    "version": "1.2.14",
+    "version": "1.2.19",
     "license": "MIT",
-    "resolved": "https://registry.npmjs.org/@rolldown/binding-freebsd-x64/-/binding-freebsd-x64-1.2.14.tgz",
-    "integrity": "sha512-u371GbXoVXrEgP20PwzoGNOdAOqAMhzo19JzzY+V4YmmnC+DTOoqdbMu+O+54emM59Mik/UdrtWgcuEDKWRPKA==",
+    "resolved": "https://registry.npmjs.org/@rolldown/binding-freebsd-x64/-/binding-freebsd-x64-1.2.19.tgz",
+    "integrity": "sha512-O8ISAOfI1nj7AuBPd30FSF47z7f7lzlk5poQVGgiikvQuGEBFYvW8ki+UEnT+YJPnNGjQzn304klt4O9FUE7mA==",
     "files": [
       {
         "file": "LICENSE",
         "sha256": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734",
-        "source": "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/LICENSE"
+        "source": "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/LICENSE"
       },
       {
         "file": "THIRD-PARTY-LICENSE",
         "sha256": "a877291d800ed43692f3f9ae09d8e01cc6f7293ad39d43896059c188ffbb8b7c",
-        "source": "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/THIRD-PARTY-LICENSE"
+        "source": "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/THIRD-PARTY-LICENSE"
       }
     ],
     "upstreamReview": {
       "namePrefix": "@rolldown/binding-",
-      "version": "1.2.14",
+      "version": "1.2.19",
       "license": "MIT",
-      "releaseEvidence": "https://api.github.com/repos/rolldown/rolldown/git/ref/tags/v1.2.14",
+      "releaseEvidence": "https://api.github.com/repos/rolldown/rolldown/git/ref/tags/v1.2.19",
       "sources": [
-        "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/LICENSE",
-        "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/THIRD-PARTY-LICENSE"
+        "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/LICENSE",
+        "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/THIRD-PARTY-LICENSE"
       ],
-      "reason": "Platform bindings belong to rolldown/rolldown at the v1.2.14 release commit. Preserve both its MIT original and the referenced third-party notice. These are Vitest/Vite development dependencies.",
+      "reason": "Platform bindings belong to rolldown/rolldown at the v1.2.19 release commit. Preserve both its MIT original and the referenced third-party notice. These are Vitest/Vite development dependencies.",
       "reviewedBy": "Codex",
-      "reviewedAt": "2026-11-14"
+      "reviewedAt": "2026-12-18"
     }
   },
   {
     "name": "@rolldown/binding-linux-arm-gnueabihf",
     "location": "node_modules/@rolldown/binding-linux-arm-gnueabihf",
-    "version": "1.2.14",
+    "version": "1.2.19",
     "license": "MIT",
-    "resolved": "https://registry.npmjs.org/@rolldown/binding-linux-arm-gnueabihf/-/binding-linux-arm-gnueabihf-1.2.14.tgz",
-    "integrity": "sha512-BqwKsdZQf6EqVWr8fv2MrDYzAvOZ7+NYFSJESRGs87fkseEhs0TU9TXgRJTkZoRRkxTizyEg1LKUXfU3/78uqg==",
+    "resolved": "https://registry.npmjs.org/@rolldown/binding-linux-arm-gnueabihf/-/binding-linux-arm-gnueabihf-1.2.19.tgz",
+    "integrity": "sha512-/lYCba5NO0yq4S0jGMH8QTBtkvQxoXjoQWzF5BcWp9MjB9jxVRD1GQDNofkVjcOj30DWyhLIN/4Oe60JKzaONw==",
     "files": [
       {
         "file": "LICENSE",
         "sha256": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734",
-        "source": "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/LICENSE"
+        "source": "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/LICENSE"
       },
       {
         "file": "THIRD-PARTY-LICENSE",
         "sha256": "a877291d800ed43692f3f9ae09d8e01cc6f7293ad39d43896059c188ffbb8b7c",
-        "source": "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/THIRD-PARTY-LICENSE"
+        "source": "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/THIRD-PARTY-LICENSE"
       }
     ],
     "upstreamReview": {
       "namePrefix": "@rolldown/binding-",
-      "version": "1.2.14",
+      "version": "1.2.19",
       "license": "MIT",
-      "releaseEvidence": "https://api.github.com/repos/rolldown/rolldown/git/ref/tags/v1.2.14",
+      "releaseEvidence": "https://api.github.com/repos/rolldown/rolldown/git/ref/tags/v1.2.19",
       "sources": [
-        "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/LICENSE",
-        "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/THIRD-PARTY-LICENSE"
+        "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/LICENSE",
+        "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/THIRD-PARTY-LICENSE"
       ],
-      "reason": "Platform bindings belong to rolldown/rolldown at the v1.2.14 release commit. Preserve both its MIT original and the referenced third-party notice. These are Vitest/Vite development dependencies.",
+      "reason": "Platform bindings belong to rolldown/rolldown at the v1.2.19 release commit. Preserve both its MIT original and the referenced third-party notice. These are Vitest/Vite development dependencies.",
       "reviewedBy": "Codex",
-      "reviewedAt": "2026-11-14"
+      "reviewedAt": "2026-12-18"
     }
   },
   {
     "name": "@rolldown/binding-linux-arm64-gnu",
     "location": "node_modules/@rolldown/binding-linux-arm64-gnu",
-    "version": "1.2.14",
+    "version": "1.2.19",
     "license": "MIT",
-    "resolved": "https://registry.npmjs.org/@rolldown/binding-linux-arm64-gnu/-/binding-linux-arm64-gnu-1.2.14.tgz",
-    "integrity": "sha512-SD9kY8M009x/7s57Z1dgUVlP5+uYBgKQK0Tkr1WIWngrtUJmRCW1RJFMY7QDla2khXhmg2i5Io7MUjcmZNZ/KQ==",
+    "resolved": "https://registry.npmjs.org/@rolldown/binding-linux-arm64-gnu/-/binding-linux-arm64-gnu-1.2.19.tgz",
+    "integrity": "sha512-pm/apFMBnSbFb3O6nG5pHO1iqHhZrjGDFEjSm+ot9J17XXPvH9L90y5h+jgfHCE+Qdlsvy8qKEcU4VKxgjD+vA==",
     "files": [
       {
         "file": "LICENSE",
         "sha256": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734",
-        "source": "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/LICENSE"
+        "source": "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/LICENSE"
       },
       {
         "file": "THIRD-PARTY-LICENSE",
         "sha256": "a877291d800ed43692f3f9ae09d8e01cc6f7293ad39d43896059c188ffbb8b7c",
-        "source": "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/THIRD-PARTY-LICENSE"
+        "source": "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/THIRD-PARTY-LICENSE"
       }
     ],
     "upstreamReview": {
       "namePrefix": "@rolldown/binding-",
-      "version": "1.2.14",
+      "version": "1.2.19",
       "license": "MIT",
-      "releaseEvidence": "https://api.github.com/repos/rolldown/rolldown/git/ref/tags/v1.2.14",
+      "releaseEvidence": "https://api.github.com/repos/rolldown/rolldown/git/ref/tags/v1.2.19",
       "sources": [
-        "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/LICENSE",
-        "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/THIRD-PARTY-LICENSE"
+        "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/LICENSE",
+        "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/THIRD-PARTY-LICENSE"
       ],
-      "reason": "Platform bindings belong to rolldown/rolldown at the v1.2.14 release commit. Preserve both its MIT original and the referenced third-party notice. These are Vitest/Vite development dependencies.",
+      "reason": "Platform bindings belong to rolldown/rolldown at the v1.2.19 release commit. Preserve both its MIT original and the referenced third-party notice. These are Vitest/Vite development dependencies.",
       "reviewedBy": "Codex",
-      "reviewedAt": "2026-11-14"
+      "reviewedAt": "2026-12-18"
     }
   },
   {
     "name": "@rolldown/binding-linux-arm64-musl",
     "location": "node_modules/@rolldown/binding-linux-arm64-musl",
-    "version": "1.2.14",
+    "version": "1.2.19",
     "license": "MIT",
-    "resolved": "https://registry.npmjs.org/@rolldown/binding-linux-arm64-musl/-/binding-linux-arm64-musl-1.2.14.tgz",
-    "integrity": "sha512-BJ2CL19M6uuWesMgnqJzgxoI+N+eV7b0A9O9vLV42y+gitC41fNa8KElau1tHVzuLWX5GzEuxMPhAO0tQXQMkg==",
+    "resolved": "https://registry.npmjs.org/@rolldown/binding-linux-arm64-musl/-/binding-linux-arm64-musl-1.2.19.tgz",
+    "integrity": "sha512-K1SmQp3FFichn8oqrNIwvFoZ5wcvjC7goBzpaMNvLf9FZc+QB/QvLmnpJZgAAGHiD980tP8FZZnXk2K94rvlxg==",
     "files": [
       {
         "file": "LICENSE",
         "sha256": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734",
-        "source": "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/LICENSE"
+        "source": "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/LICENSE"
       },
       {
         "file": "THIRD-PARTY-LICENSE",
         "sha256": "a877291d800ed43692f3f9ae09d8e01cc6f7293ad39d43896059c188ffbb8b7c",
-        "source": "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/THIRD-PARTY-LICENSE"
+        "source": "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/THIRD-PARTY-LICENSE"
       }
     ],
     "upstreamReview": {
       "namePrefix": "@rolldown/binding-",
-      "version": "1.2.14",
+      "version": "1.2.19",
       "license": "MIT",
-      "releaseEvidence": "https://api.github.com/repos/rolldown/rolldown/git/ref/tags/v1.2.14",
+      "releaseEvidence": "https://api.github.com/repos/rolldown/rolldown/git/ref/tags/v1.2.19",
       "sources": [
-        "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/LICENSE",
-        "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/THIRD-PARTY-LICENSE"
+        "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/LICENSE",
+        "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/THIRD-PARTY-LICENSE"
       ],
-      "reason": "Platform bindings belong to rolldown/rolldown at the v1.2.14 release commit. Preserve both its MIT original and the referenced third-party notice. These are Vitest/Vite development dependencies.",
+      "reason": "Platform bindings belong to rolldown/rolldown at the v1.2.19 release commit. Preserve both its MIT original and the referenced third-party notice. These are Vitest/Vite development dependencies.",
       "reviewedBy": "Codex",
-      "reviewedAt": "2026-11-14"
+      "reviewedAt": "2026-12-18"
     }
   },
   {
     "name": "@rolldown/binding-linux-ppc64-gnu",
     "location": "node_modules/@rolldown/binding-linux-ppc64-gnu",
-    "version": "1.2.14",
+    "version": "1.2.19",
     "license": "MIT",
-    "resolved": "https://registry.npmjs.org/@rolldown/binding-linux-ppc64-gnu/-/binding-linux-ppc64-gnu-1.2.14.tgz",
-    "integrity": "sha512-4+Kl8daPV8NDHaD7mfCcc1pRM+Qg7ab8DyMm5FG5WoZgv4h2i3KFN1CybYBNbQqmuYm7ftJLvmMI1eHYJ22S/Q==",
+    "resolved": "https://registry.npmjs.org/@rolldown/binding-linux-ppc64-gnu/-/binding-linux-ppc64-gnu-1.2.19.tgz",
+    "integrity": "sha512-I0xwD57jP/3A7+5UPZin2w8Y7XHEmEM5zqpYZOcQ45MlNW6tUJUziymV3yRr7rL4vwyfEcRsRksC4a7Kc08p5Q==",
     "files": [
       {
         "file": "LICENSE",
         "sha256": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734",
-        "source": "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/LICENSE"
+        "source": "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/LICENSE"
       },
       {
         "file": "THIRD-PARTY-LICENSE",
         "sha256": "a877291d800ed43692f3f9ae09d8e01cc6f7293ad39d43896059c188ffbb8b7c",
-        "source": "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/THIRD-PARTY-LICENSE"
+        "source": "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/THIRD-PARTY-LICENSE"
       }
     ],
     "upstreamReview": {
       "namePrefix": "@rolldown/binding-",
-      "version": "1.2.14",
+      "version": "1.2.19",
       "license": "MIT",
-      "releaseEvidence": "https://api.github.com/repos/rolldown/rolldown/git/ref/tags/v1.2.14",
+      "releaseEvidence": "https://api.github.com/repos/rolldown/rolldown/git/ref/tags/v1.2.19",
       "sources": [
-        "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/LICENSE",
-        "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/THIRD-PARTY-LICENSE"
+        "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/LICENSE",
+        "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/THIRD-PARTY-LICENSE"
       ],
-      "reason": "Platform bindings belong to rolldown/rolldown at the v1.2.14 release commit. Preserve both its MIT original and the referenced third-party notice. These are Vitest/Vite development dependencies.",
+      "reason": "Platform bindings belong to rolldown/rolldown at the v1.2.19 release commit. Preserve both its MIT original and the referenced third-party notice. These are Vitest/Vite development dependencies.",
       "reviewedBy": "Codex",
-      "reviewedAt": "2026-11-14"
+      "reviewedAt": "2026-12-18"
     }
   },
   {
     "name": "@rolldown/binding-linux-s390x-gnu",
     "location": "node_modules/@rolldown/binding-linux-s390x-gnu",
-    "version": "1.2.14",
+    "version": "1.2.19",
     "license": "MIT",
-    "resolved": "https://registry.npmjs.org/@rolldown/binding-linux-s390x-gnu/-/binding-linux-s390x-gnu-1.2.14.tgz",
-    "integrity": "sha512-V/h8ePq1fKDrmtFMz6xcCN3DKvuvMRrwwD1q0PkBeeo4DpK64biaKvqWGVxqCeYKqeRk7gE7/iKPxLCn08O97A==",
+    "resolved": "https://registry.npmjs.org/@rolldown/binding-linux-s390x-gnu/-/binding-linux-s390x-gnu-1.2.19.tgz",
+    "integrity": "sha512-BrtEHT24SNXj9HiXqy+s/kXiSiQGt6EKCPUlRirAoIioVxKGnbXBUEkbZASAei7iZJB0/Ynm+0JP00Ipx7AnSw==",
     "files": [
       {
         "file": "LICENSE",
         "sha256": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734",
-        "source": "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/LICENSE"
+        "source": "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/LICENSE"
       },
       {
         "file": "THIRD-PARTY-LICENSE",
         "sha256": "a877291d800ed43692f3f9ae09d8e01cc6f7293ad39d43896059c188ffbb8b7c",
-        "source": "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/THIRD-PARTY-LICENSE"
+        "source": "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/THIRD-PARTY-LICENSE"
       }
     ],
     "upstreamReview": {
       "namePrefix": "@rolldown/binding-",
-      "version": "1.2.14",
+      "version": "1.2.19",
       "license": "MIT",
-      "releaseEvidence": "https://api.github.com/repos/rolldown/rolldown/git/ref/tags/v1.2.14",
+      "releaseEvidence": "https://api.github.com/repos/rolldown/rolldown/git/ref/tags/v1.2.19",
       "sources": [
-        "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/LICENSE",
-        "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/THIRD-PARTY-LICENSE"
+        "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/LICENSE",
+        "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/THIRD-PARTY-LICENSE"
       ],
-      "reason": "Platform bindings belong to rolldown/rolldown at the v1.2.14 release commit. Preserve both its MIT original and the referenced third-party notice. These are Vitest/Vite development dependencies.",
+      "reason": "Platform bindings belong to rolldown/rolldown at the v1.2.19 release commit. Preserve both its MIT original and the referenced third-party notice. These are Vitest/Vite development dependencies.",
       "reviewedBy": "Codex",
-      "reviewedAt": "2026-11-14"
+      "reviewedAt": "2026-12-18"
     }
   },
   {
     "name": "@rolldown/binding-linux-x64-gnu",
     "location": "node_modules/@rolldown/binding-linux-x64-gnu",
-    "version": "1.2.14",
+    "version": "1.2.19",
     "license": "MIT",
-    "resolved": "https://registry.npmjs.org/@rolldown/binding-linux-x64-gnu/-/binding-linux-x64-gnu-1.2.14.tgz",
-    "integrity": "sha512-WxalXzgrLVpKC93xfpaJ3gCXUWzeCr+FRCbDVD2mUAy4L6Vo3lNVz0epUEUpxPWJkLNYUwM4OSIikv36OJ9mLg==",
+    "resolved": "https://registry.npmjs.org/@rolldown/binding-linux-x64-gnu/-/binding-linux-x64-gnu-1.2.19.tgz",
+    "integrity": "sha512-rm75/9DkHKeU2WnA8w4X94WGYgLlDCFCfkQC+4bguVJmC/jvDRv2B+2wLOYhyE0fVuv7//Ckk39OoOufyCu76Q==",
     "files": [
       {
         "file": "LICENSE",
         "sha256": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734",
-        "source": "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/LICENSE"
+        "source": "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/LICENSE"
       },
       {
         "file": "THIRD-PARTY-LICENSE",
         "sha256": "a877291d800ed43692f3f9ae09d8e01cc6f7293ad39d43896059c188ffbb8b7c",
-        "source": "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/THIRD-PARTY-LICENSE"
+        "source": "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/THIRD-PARTY-LICENSE"
       }
     ],
     "upstreamReview": {
       "namePrefix": "@rolldown/binding-",
-      "version": "1.2.14",
+      "version": "1.2.19",
       "license": "MIT",
-      "releaseEvidence": "https://api.github.com/repos/rolldown/rolldown/git/ref/tags/v1.2.14",
+      "releaseEvidence": "https://api.github.com/repos/rolldown/rolldown/git/ref/tags/v1.2.19",
       "sources": [
-        "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/LICENSE",
-        "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/THIRD-PARTY-LICENSE"
+        "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/LICENSE",
+        "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/THIRD-PARTY-LICENSE"
       ],
-      "reason": "Platform bindings belong to rolldown/rolldown at the v1.2.14 release commit. Preserve both its MIT original and the referenced third-party notice. These are Vitest/Vite development dependencies.",
+      "reason": "Platform bindings belong to rolldown/rolldown at the v1.2.19 release commit. Preserve both its MIT original and the referenced third-party notice. These are Vitest/Vite development dependencies.",
       "reviewedBy": "Codex",
-      "reviewedAt": "2026-11-14"
+      "reviewedAt": "2026-12-18"
     }
   },
   {
     "name": "@rolldown/binding-linux-x64-musl",
     "location": "node_modules/@rolldown/binding-linux-x64-musl",
-    "version": "1.2.14",
+    "version": "1.2.19",
     "license": "MIT",
-    "resolved": "https://registry.npmjs.org/@rolldown/binding-linux-x64-musl/-/binding-linux-x64-musl-1.2.14.tgz",
-    "integrity": "sha512-3G3tnAmTpdk9jO3GQtyHXqeFD2SlecfTws/Y3M2mmj9nMBwwuLT4kur8sZKeu7ENUHSpVO3cIsm5A52LEWWwlg==",
+    "resolved": "https://registry.npmjs.org/@rolldown/binding-linux-x64-musl/-/binding-linux-x64-musl-1.2.19.tgz",
+    "integrity": "sha512-irh/4+iYFM4GAzpluDErgjz89bj6NDtqqMAG/6O1LG38Ed3NpyebzCpcVNkFW8uhy+/3/BocUvnXDR33CXWe9A==",
     "files": [
       {
         "file": "LICENSE",
         "sha256": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734",
-        "source": "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/LICENSE"
+        "source": "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/LICENSE"
       },
       {
         "file": "THIRD-PARTY-LICENSE",
         "sha256": "a877291d800ed43692f3f9ae09d8e01cc6f7293ad39d43896059c188ffbb8b7c",
-        "source": "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/THIRD-PARTY-LICENSE"
+        "source": "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/THIRD-PARTY-LICENSE"
       }
     ],
     "upstreamReview": {
       "namePrefix": "@rolldown/binding-",
-      "version": "1.2.14",
+      "version": "1.2.19",
       "license": "MIT",
-      "releaseEvidence": "https://api.github.com/repos/rolldown/rolldown/git/ref/tags/v1.2.14",
+      "releaseEvidence": "https://api.github.com/repos/rolldown/rolldown/git/ref/tags/v1.2.19",
       "sources": [
-        "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/LICENSE",
-        "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/THIRD-PARTY-LICENSE"
+        "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/LICENSE",
+        "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/THIRD-PARTY-LICENSE"
       ],
-      "reason": "Platform bindings belong to rolldown/rolldown at the v1.2.14 release commit. Preserve both its MIT original and the referenced third-party notice. These are Vitest/Vite development dependencies.",
+      "reason": "Platform bindings belong to rolldown/rolldown at the v1.2.19 release commit. Preserve both its MIT original and the referenced third-party notice. These are Vitest/Vite development dependencies.",
       "reviewedBy": "Codex",
-      "reviewedAt": "2026-11-14"
+      "reviewedAt": "2026-12-18"
     }
   },
   {
     "name": "@rolldown/binding-openharmony-arm64",
     "location": "node_modules/@rolldown/binding-openharmony-arm64",
-    "version": "1.2.14",
+    "version": "1.2.19",
     "license": "MIT",
-    "resolved": "https://registry.npmjs.org/@rolldown/binding-openharmony-arm64/-/binding-openharmony-arm64-1.2.14.tgz",
-    "integrity": "sha512-qyr5XiNGxm2ytx17vvtcJ9nXn6v1gENETi503bJx3OGwZ1tSonj7BosxbMa/xeAfSl5iS9X6KjEWYXLu6v1L7Q==",
+    "resolved": "https://registry.npmjs.org/@rolldown/binding-openharmony-arm64/-/binding-openharmony-arm64-1.2.19.tgz",
+    "integrity": "sha512-+KWTWNoPt+CfSq94CiceWu3yPE+QzkaG+phPyz9G60tmZLwfQkcA4AeksafzvJAw4pvg1mcd5a1TkUqVv0s4JA==",
     "files": [
       {
         "file": "LICENSE",
         "sha256": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734",
-        "source": "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/LICENSE"
+        "source": "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/LICENSE"
       },
       {
         "file": "THIRD-PARTY-LICENSE",
         "sha256": "a877291d800ed43692f3f9ae09d8e01cc6f7293ad39d43896059c188ffbb8b7c",
-        "source": "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/THIRD-PARTY-LICENSE"
+        "source": "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/THIRD-PARTY-LICENSE"
       }
     ],
     "upstreamReview": {
       "namePrefix": "@rolldown/binding-",
-      "version": "1.2.14",
+      "version": "1.2.19",
       "license": "MIT",
-      "releaseEvidence": "https://api.github.com/repos/rolldown/rolldown/git/ref/tags/v1.2.14",
+      "releaseEvidence": "https://api.github.com/repos/rolldown/rolldown/git/ref/tags/v1.2.19",
       "sources": [
-        "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/LICENSE",
-        "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/THIRD-PARTY-LICENSE"
+        "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/LICENSE",
+        "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/THIRD-PARTY-LICENSE"
       ],
-      "reason": "Platform bindings belong to rolldown/rolldown at the v1.2.14 release commit. Preserve both its MIT original and the referenced third-party notice. These are Vitest/Vite development dependencies.",
+      "reason": "Platform bindings belong to rolldown/rolldown at the v1.2.19 release commit. Preserve both its MIT original and the referenced third-party notice. These are Vitest/Vite development dependencies.",
       "reviewedBy": "Codex",
-      "reviewedAt": "2026-11-14"
+      "reviewedAt": "2026-12-18"
+    }
+  },
+  {
+    "name": "@rolldown/binding-wasm32-wasi",
+    "location": "node_modules/@rolldown/binding-wasm32-wasi",
+    "version": "1.2.19",
+    "license": "MIT",
+    "resolved": "https://registry.npmjs.org/@rolldown/binding-wasm32-wasi/-/binding-wasm32-wasi-1.2.19.tgz",
+    "integrity": "sha512-7EH+skOsl5qpWnK0vzamgJFhOv1cwxQpsxm8tI883K9fur5c27p8q87fzEO6BbBPabA2/+s/zR63/pLc137iOg==",
+    "files": [
+      {
+        "file": "LICENSE",
+        "sha256": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734",
+        "source": "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/LICENSE"
+      },
+      {
+        "file": "THIRD-PARTY-LICENSE",
+        "sha256": "a877291d800ed43692f3f9ae09d8e01cc6f7293ad39d43896059c188ffbb8b7c",
+        "source": "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/THIRD-PARTY-LICENSE"
+      }
+    ],
+    "upstreamReview": {
+      "namePrefix": "@rolldown/binding-",
+      "version": "1.2.19",
+      "license": "MIT",
+      "releaseEvidence": "https://api.github.com/repos/rolldown/rolldown/git/ref/tags/v1.2.19",
+      "sources": [
+        "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/LICENSE",
+        "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/THIRD-PARTY-LICENSE"
+      ],
+      "reason": "Platform bindings belong to rolldown/rolldown at the v1.2.19 release commit. Preserve both its MIT original and the referenced third-party notice. These are Vitest/Vite development dependencies.",
+      "reviewedBy": "Codex",
+      "reviewedAt": "2026-12-18"
+    }
+  },
+  {
+    "name": "@emnapi/core",
+    "location": "node_modules/@rolldown/binding-wasm32-wasi/node_modules/@emnapi/core",
+    "version": "2.0.0-beta.2",
+    "license": "MIT",
+    "resolved": "https://registry.npmjs.org/@emnapi/core/-/core-2.0.0-beta.2.tgz",
+    "integrity": "sha512-MzCVoWtcg4Pm2B3je5mMvYMvj3MmBKw+fU7vbsJc9/iT8ip6/eYIHo/Dsm/mr+wsHB6SEyJDuxB09Yy6r/8+4A==",
+    "files": [
+      {
+        "file": "LICENSE",
+        "sha256": "2088f55c6731498410b20c95ebd345ed4a4a800bf74c0fba4d282fd2a021daaa",
+        "source": "https://raw.githubusercontent.com/toyobayashi/emnapi/5afb65887f6463bbef7a13607bf86406c33218e5/LICENSE"
+      }
+    ],
+    "upstreamReview": {
+      "name": "@emnapi/core",
+      "version": "2.0.0-beta.2",
+      "license": "MIT",
+      "releaseEvidence": "https://registry.npmjs.org/@emnapi/core/2.0.0-beta.2",
+      "sources": [
+        "https://raw.githubusercontent.com/toyobayashi/emnapi/5afb65887f6463bbef7a13607bf86406c33218e5/LICENSE"
+      ],
+      "reason": "The published npm gitHead identifies the emnapi source commit and its MIT license. Rolldown uses this package for its optional WASM binding.",
+      "reviewedBy": "Codex",
+      "reviewedAt": "2026-12-18"
+    }
+  },
+  {
+    "name": "@emnapi/runtime",
+    "location": "node_modules/@rolldown/binding-wasm32-wasi/node_modules/@emnapi/runtime",
+    "version": "2.0.0-beta.2",
+    "license": "MIT",
+    "resolved": "https://registry.npmjs.org/@emnapi/runtime/-/runtime-2.0.0-beta.2.tgz",
+    "integrity": "sha512-JcrSPzPvZuNZvJqPTF9Fw25LbOJ8avzFVlaf2grmH4Cku0oGP47tRgqPZadcfj3YoZMHkFVnCYFbQM8I+i5QEw==",
+    "files": [
+      {
+        "file": "LICENSE",
+        "sha256": "2088f55c6731498410b20c95ebd345ed4a4a800bf74c0fba4d282fd2a021daaa",
+        "source": "https://raw.githubusercontent.com/toyobayashi/emnapi/5afb65887f6463bbef7a13607bf86406c33218e5/LICENSE"
+      }
+    ],
+    "upstreamReview": {
+      "name": "@emnapi/runtime",
+      "version": "2.0.0-beta.2",
+      "license": "MIT",
+      "releaseEvidence": "https://registry.npmjs.org/@emnapi/runtime/2.0.0-beta.2",
+      "sources": [
+        "https://raw.githubusercontent.com/toyobayashi/emnapi/5afb65887f6463bbef7a13607bf86406c33218e5/LICENSE"
+      ],
+      "reason": "The published npm gitHead identifies the emnapi source commit and its MIT license. Rolldown uses this package for its optional WASM binding.",
+      "reviewedBy": "Codex",
+      "reviewedAt": "2026-12-18"
+    }
+  },
+  {
+    "name": "@emnapi/wasi-threads",
+    "location": "node_modules/@rolldown/binding-wasm32-wasi/node_modules/@emnapi/wasi-threads",
+    "version": "2.2.0",
+    "license": "MIT",
+    "resolved": "https://registry.npmjs.org/@emnapi/wasi-threads/-/wasi-threads-2.2.0.tgz",
+    "integrity": "sha512-JP7OYH38Q7+pyTAe14raZHLQIK7BDKbdwji+Xi3pcd/6QkJYQH3SX4wu6EplGrGJWRepoNzedfm0G3B9Z4e9Rw==",
+    "files": [
+      {
+        "file": "LICENSE",
+        "sha256": "2088f55c6731498410b20c95ebd345ed4a4a800bf74c0fba4d282fd2a021daaa",
+        "source": "https://raw.githubusercontent.com/toyobayashi/emnapi/64c78aee566f3a40abbd8e490f2d63609a067d3e/LICENSE"
+      }
+    ],
+    "upstreamReview": {
+      "name": "@emnapi/wasi-threads",
+      "version": "2.2.0",
+      "license": "MIT",
+      "releaseEvidence": "https://registry.npmjs.org/@emnapi/wasi-threads/2.2.0",
+      "sources": [
+        "https://raw.githubusercontent.com/toyobayashi/emnapi/64c78aee566f3a40abbd8e490f2d63609a067d3e/LICENSE"
+      ],
+      "reason": "The published npm gitHead identifies the emnapi source commit and its MIT license. Rolldown uses this package for its optional WASM binding.",
+      "reviewedBy": "Codex",
+      "reviewedAt": "2026-12-18"
+    }
+  },
+  {
+    "name": "@napi-rs/wasm-runtime",
+    "location": "node_modules/@rolldown/binding-wasm32-wasi/node_modules/@napi-rs/wasm-runtime",
+    "version": "1.2.6",
+    "license": "MIT",
+    "resolved": "https://registry.npmjs.org/@napi-rs/wasm-runtime/-/wasm-runtime-1.2.6.tgz",
+    "integrity": "sha512-mRyDmEw9/fCDXCGfL1sbgIw/GUK0PVxRW4YwgPN61F3LQ+fSyoBFarJVzgGyhF6kRzEQZ0FejDqm4WLXSeqQmw==",
+    "files": [
+      {
+        "file": "LICENSE",
+        "sha256": "3f1ce66533302df3a32edbfdfc0b78f0dd34659e4c1f5817162e5ea3c2297215",
+        "source": "https://raw.githubusercontent.com/napi-rs/napi-rs/4fff029f67693d08be0ff16818eb9ead2637a99e/LICENSE"
+      }
+    ],
+    "upstreamReview": {
+      "name": "@napi-rs/wasm-runtime",
+      "version": "1.2.6",
+      "license": "MIT",
+      "releaseEvidence": "https://registry.npmjs.org/@napi-rs/wasm-runtime/1.2.6",
+      "sources": [
+        "https://raw.githubusercontent.com/napi-rs/napi-rs/4fff029f67693d08be0ff16818eb9ead2637a99e/LICENSE"
+      ],
+      "reason": "The published npm gitHead identifies the napi-rs source commit, where wasm-runtime declares MIT. Rolldown uses this package for its optional WASM binding.",
+      "reviewedBy": "Codex",
+      "reviewedAt": "2026-12-18"
     }
   },
   {
     "name": "@rolldown/binding-win32-arm64-msvc",
     "location": "node_modules/@rolldown/binding-win32-arm64-msvc",
-    "version": "1.2.14",
+    "version": "1.2.19",
     "license": "MIT",
-    "resolved": "https://registry.npmjs.org/@rolldown/binding-win32-arm64-msvc/-/binding-win32-arm64-msvc-1.2.14.tgz",
-    "integrity": "sha512-oA4o5o0S2yB199YyYXDzKUv1Z56Rc+mgOjwm7Z/vJ9Z8igiDPYvoOuDyo6g7AK/ZaF09nPhDKVnGBcYHO11GXA==",
+    "resolved": "https://registry.npmjs.org/@rolldown/binding-win32-arm64-msvc/-/binding-win32-arm64-msvc-1.2.19.tgz",
+    "integrity": "sha512-3Q1Yg1Q7tEvBWoZf5rFvG/GKZQPgwfru+p4wBajDfJFBs0SHCpL++dfTjW9gyAKd1T7ZpIYvdaUax7Pa/IhFVQ==",
     "files": [
       {
         "file": "LICENSE",
         "sha256": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734",
-        "source": "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/LICENSE"
+        "source": "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/LICENSE"
       },
       {
         "file": "THIRD-PARTY-LICENSE",
         "sha256": "a877291d800ed43692f3f9ae09d8e01cc6f7293ad39d43896059c188ffbb8b7c",
-        "source": "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/THIRD-PARTY-LICENSE"
+        "source": "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/THIRD-PARTY-LICENSE"
       }
     ],
     "upstreamReview": {
       "namePrefix": "@rolldown/binding-",
-      "version": "1.2.14",
+      "version": "1.2.19",
       "license": "MIT",
-      "releaseEvidence": "https://api.github.com/repos/rolldown/rolldown/git/ref/tags/v1.2.14",
+      "releaseEvidence": "https://api.github.com/repos/rolldown/rolldown/git/ref/tags/v1.2.19",
       "sources": [
-        "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/LICENSE",
-        "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/THIRD-PARTY-LICENSE"
+        "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/LICENSE",
+        "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/THIRD-PARTY-LICENSE"
       ],
-      "reason": "Platform bindings belong to rolldown/rolldown at the v1.2.14 release commit. Preserve both its MIT original and the referenced third-party notice. These are Vitest/Vite development dependencies.",
+      "reason": "Platform bindings belong to rolldown/rolldown at the v1.2.19 release commit. Preserve both its MIT original and the referenced third-party notice. These are Vitest/Vite development dependencies.",
       "reviewedBy": "Codex",
-      "reviewedAt": "2026-11-14"
+      "reviewedAt": "2026-12-18"
     }
   },
   {
     "name": "@rolldown/binding-win32-x64-msvc",
     "location": "node_modules/@rolldown/binding-win32-x64-msvc",
-    "version": "1.2.14",
+    "version": "1.2.19",
     "license": "MIT",
-    "resolved": "https://registry.npmjs.org/@rolldown/binding-win32-x64-msvc/-/binding-win32-x64-msvc-1.2.14.tgz",
-    "integrity": "sha512-9mE94bf2GZUaR/fUSXCMpBoWkctu421Mi0ORpm4zqfbkjKep7RxzPFa5etcGs5h+2KApoWBOA/hAJa/7saGgEQ==",
+    "resolved": "https://registry.npmjs.org/@rolldown/binding-win32-x64-msvc/-/binding-win32-x64-msvc-1.2.19.tgz",
+    "integrity": "sha512-y/sqRRc6d7hECzOFc5n3LSeqctmIp9mMjY1Kq4s14uLPd/LZ4z7i1zrW6fMtp2mPeuQIC4e6ULMcwQzMomqQag==",
     "files": [
       {
         "file": "LICENSE",
         "sha256": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734",
-        "source": "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/LICENSE"
+        "source": "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/LICENSE"
       },
       {
         "file": "THIRD-PARTY-LICENSE",
         "sha256": "a877291d800ed43692f3f9ae09d8e01cc6f7293ad39d43896059c188ffbb8b7c",
-        "source": "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/THIRD-PARTY-LICENSE"
+        "source": "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/THIRD-PARTY-LICENSE"
       }
     ],
     "upstreamReview": {
       "namePrefix": "@rolldown/binding-",
-      "version": "1.2.14",
+      "version": "1.2.19",
       "license": "MIT",
-      "releaseEvidence": "https://api.github.com/repos/rolldown/rolldown/git/ref/tags/v1.2.14",
+      "releaseEvidence": "https://api.github.com/repos/rolldown/rolldown/git/ref/tags/v1.2.19",
       "sources": [
-        "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/LICENSE",
-        "https://raw.githubusercontent.com/rolldown/rolldown/c9a8cda42bc0fdd84c7b4b4e6d7f95ae83e8b5f7/THIRD-PARTY-LICENSE"
+        "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/LICENSE",
+        "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/THIRD-PARTY-LICENSE"
       ],
-      "reason": "Platform bindings belong to rolldown/rolldown at the v1.2.14 release commit. Preserve both its MIT original and the referenced third-party notice. These are Vitest/Vite development dependencies.",
+      "reason": "Platform bindings belong to rolldown/rolldown at the v1.2.19 release commit. Preserve both its MIT original and the referenced third-party notice. These are Vitest/Vite development dependencies.",
       "reviewedBy": "Codex",
-      "reviewedAt": "2026-11-14"
+      "reviewedAt": "2026-12-18"
     }
   },
   {
