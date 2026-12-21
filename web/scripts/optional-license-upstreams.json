@@ -1,30 +1,30 @@
 [
   {
     "namePrefix": "@next/swc-",
-    "version": "16.5.1",
+    "version": "16.5.3",
     "license": "MIT",
-    "releaseEvidence": "https://api.github.com/repos/vercel/next.js/git/ref/tags/v16.5.1",
-    "sources": ["https://raw.githubusercontent.com/vercel/next.js/22ab07987c4de8e903097dd651c3a8ee99816a2a/license.md"],
+    "releaseEvidence": "https://api.github.com/repos/vercel/next.js/git/ref/tags/v16.5.3",
+    "sources": ["https://raw.githubusercontent.com/vercel/next.js/975316f40fa35190800c810527eeeeba42f09310/license.md"],
     "sourceSha256": {
-      "https://raw.githubusercontent.com/vercel/next.js/22ab07987c4de8e903097dd651c3a8ee99816a2a/license.md": "ee765244e2d59f5234d474f62e0766fa0c8b99af967fdd4c0cb8dcb0c76ea224"
+      "https://raw.githubusercontent.com/vercel/next.js/975316f40fa35190800c810527eeeeba42f09310/license.md": "ee765244e2d59f5234d474f62e0766fa0c8b99af967fdd4c0cb8dcb0c76ea224"
     },
     "verifyShippedNotice": true,
-    "reason": "The platform packages identify vercel/next.js as their source repository. The v16.5.1 tag resolves to the pinned commit, and its MIT license matches the notice shipped in each integrity-verified npm archive. These binaries are build tools for the static export.",
+    "reason": "The platform packages identify vercel/next.js as their source repository. The v16.5.3 tag resolves to the pinned commit, and its MIT license matches the notice shipped in each integrity-verified npm archive. These binaries are build tools for the static export.",
     "reviewedBy": "Codex",
-    "reviewedAt": "2026-12-11"
+    "reviewedAt": "2026-12-21"
   },
   {
     "namePrefix": "@rolldown/binding-",
-    "version": "1.2.19",
+    "version": "1.5.1",
     "license": "MIT",
-    "releaseEvidence": "https://api.github.com/repos/rolldown/rolldown/git/ref/tags/v1.2.19",
+    "releaseEvidence": "https://api.github.com/repos/rolldown/rolldown/git/ref/tags/v1.5.1",
     "sources": [
-      "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/LICENSE",
-      "https://raw.githubusercontent.com/rolldown/rolldown/b9c75ddc8bd50f2c1a4c7be0b548bdab5cba85ab/THIRD-PARTY-LICENSE"
+      "https://raw.githubusercontent.com/rolldown/rolldown/c2591e1ce0bcc1ec828fbdbbba338429e0c7b2c7/LICENSE",
+      "https://raw.githubusercontent.com/rolldown/rolldown/c2591e1ce0bcc1ec828fbdbbba338429e0c7b2c7/THIRD-PARTY-LICENSE"
     ],
-    "reason": "Platform bindings belong to rolldown/rolldown at the v1.2.19 release commit. Preserve both its MIT original and the referenced third-party notice. These are Vitest/Vite development dependencies.",
+    "reason": "Platform bindings belong to rolldown/rolldown at the v1.5.1 release commit. Preserve both its MIT original and the referenced third-party notice. These are Vitest/Vite development dependencies.",
     "reviewedBy": "Codex",
-    "reviewedAt": "2026-12-18"
+    "reviewedAt": "2026-12-21"
   },
   {
     "namePrefix": "@unrs/resolver-binding-",

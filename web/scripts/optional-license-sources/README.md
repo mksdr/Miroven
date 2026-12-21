@@ -28,7 +28,7 @@ for its libraries' licenses.
 `../optional-license-upstreams.json` records the reviewed release/source relation
 and original URLs pinned to full source commits. The manifest marks these as
 `upstreamReview`, with each file's `source`. Rolldown and UnRS use this evidence
-when their archives omit originals. SWC 16.5.1 ships a license, and
+when their archives omit originals. SWC 16.5.3 ships a license, and
 `verifyShippedNotice` requires it to match the pinned upstream original before
 recording the source. `archive-optional-licenses.mjs` reuses cached SWC evidence
 only when the notice matches the upstream SHA-256 pinned in `sourceSha256`.
@@ -75,7 +75,7 @@ LICENSE·COPYING·NOTICE·COPYRIGHT 원문은 npm 배포본에서 가져옵니�
 
 `../optional-license-upstreams.json`에 검토한 릴리스·소스 관계와 전체 커밋 해시로 고정한
 원문 URL을 기록합니다. manifest에는 `upstreamReview`와 파일별 `source`를 남깁니다.
-Rolldown과 UnRS는 배포본에 원문이 없을 때 이 근거를 사용합니다. SWC 16.5.1은 라이선스를
+Rolldown과 UnRS는 배포본에 원문이 없을 때 이 근거를 사용합니다. SWC 16.5.3은 라이선스를
 동봉하며, `verifyShippedNotice`는 배포본 원문이 고정된 upstream 원문과 일치할 때만 출처를
 기록합니다. `archive-optional-licenses.mjs`는 보관된 SWC 고지의 해시가 `sourceSha256`에
 고정된 upstream 원문의 SHA-256과 일치할 때만 증빙을 재사용합니다. Rolldown이 참조하는

@@ -343,166 +343,166 @@
   {
     "name": "next/@vercel/og",
     "location": "node_modules/next/dist/compiled/@vercel/og/LICENSE",
-    "version": "1.0.1 (next@16.5.1)",
+    "version": "1.0.1 (next@16.5.3)",
     "license": "MPL-2.0",
     "status": "pass",
-    "reason": "Next.js@16.5.1에 내장된 @vercel/og로, 정적 내보내기 배포물(out/)에서 사용되지 않으며 원문은 2차 라이선스 비호환 표시(Exhibit B)가 없는 표준 MPL-2.0으로 AGPL-3.0-only와 호환됩니다.",
-    "source": "https://github.com/vercel/next.js/tree/22ab07987c4de8e903097dd651c3a8ee99816a2a/packages/next/src/compiled/%40vercel/og",
+    "reason": "Next.js@16.5.3에 내장된 @vercel/og로, 정적 내보내기 배포물(out/)에서 사용되지 않으며 원문은 2차 라이선스 비호환 표시(Exhibit B)가 없는 표준 MPL-2.0으로 AGPL-3.0-only와 호환됩니다.",
+    "source": "https://github.com/vercel/next.js/tree/975316f40fa35190800c810527eeeeba42f09310/packages/next/src/compiled/%40vercel/og",
     "reviewedBy": "Codex",
-    "reviewedAt": "2026-12-11"
+    "reviewedAt": "2026-12-21"
   },
   {
     "name": "next/@vercel/og/satori",
     "location": "node_modules/next/dist/compiled/@vercel/og/satori/LICENSE",
-    "version": "bundled (next@16.5.1)",
+    "version": "bundled (next@16.5.3)",
     "license": "",
     "status": "pass",
-    "reason": "Next.js@16.5.1 내장 @vercel/og/satori 디렉터리에 package.json 식별자가 없으나, 동봉된 LICENSE 원문을 확인한 결과 2차 라이선스 비호환 표시(Exhibit B)가 없는 표준 MPL-2.0이며 정적 내보내기 배포물(out/)에 포함되지 않습니다.",
-    "source": "https://github.com/vercel/next.js/tree/22ab07987c4de8e903097dd651c3a8ee99816a2a/packages/next/src/compiled/%40vercel/og/satori",
+    "reason": "Next.js@16.5.3 내장 @vercel/og/satori 디렉터리에 package.json 식별자가 없으나, 동봉된 LICENSE 원문을 확인한 결과 2차 라이선스 비호환 표시(Exhibit B)가 없는 표준 MPL-2.0이며 정적 내보내기 배포물(out/)에 포함되지 않습니다.",
+    "source": "https://github.com/vercel/next.js/tree/975316f40fa35190800c810527eeeeba42f09310/packages/next/src/compiled/%40vercel/og/satori",
     "reviewedBy": "Codex",
-    "reviewedAt": "2026-12-11"
+    "reviewedAt": "2026-12-21"
   },
   {
     "name": "next/busboy",
     "location": "node_modules/next/dist/compiled/busboy/LICENSE",
-    "version": "bundled (next@16.5.1)",
+    "version": "bundled (next@16.5.3)",
     "license": "",
     "status": "pass",
-    "reason": "Next.js@16.5.1 내장 busboy의 package.json에 license 필드가 누락되어 있으나, 동봉된 LICENSE 원문이 표준 MIT 라이선스(Copyright Brian White)임을 확인했습니다.",
-    "source": "https://github.com/vercel/next.js/blob/22ab07987c4de8e903097dd651c3a8ee99816a2a/packages/next/src/compiled/busboy/LICENSE",
+    "reason": "Next.js@16.5.3 내장 busboy의 package.json에 license 필드가 누락되어 있으나, 동봉된 LICENSE 원문이 표준 MIT 라이선스(Copyright Brian White)임을 확인했습니다.",
+    "source": "https://github.com/vercel/next.js/blob/975316f40fa35190800c810527eeeeba42f09310/packages/next/src/compiled/busboy/LICENSE",
     "reviewedBy": "Codex",
-    "reviewedAt": "2026-12-11"
+    "reviewedAt": "2026-12-21"
   },
   {
     "name": "next/ignore-loader",
     "location": "node_modules/next/dist/compiled/ignore-loader/LICENSE",
-    "version": "bundled (next@16.5.1)",
+    "version": "bundled (next@16.5.3)",
     "license": "",
     "status": "pass",
-    "reason": "Next.js@16.5.1 내장 ignore-loader의 package.json에 license 필드가 누락되어 있으나, 동봉된 LICENSE 원문이 표준 MIT 라이선스(Copyright 2016 Cherry Ng)임을 확인했습니다.",
-    "source": "https://github.com/vercel/next.js/blob/22ab07987c4de8e903097dd651c3a8ee99816a2a/packages/next/src/compiled/ignore-loader/LICENSE",
+    "reason": "Next.js@16.5.3 내장 ignore-loader의 package.json에 license 필드가 누락되어 있으나, 동봉된 LICENSE 원문이 표준 MIT 라이선스(Copyright 2016 Cherry Ng)임을 확인했습니다.",
+    "source": "https://github.com/vercel/next.js/blob/975316f40fa35190800c810527eeeeba42f09310/packages/next/src/compiled/ignore-loader/LICENSE",
     "reviewedBy": "Codex",
-    "reviewedAt": "2026-12-11"
+    "reviewedAt": "2026-12-21"
   },
   {
     "name": "next/querystring-es3",
     "location": "node_modules/next/dist/compiled/querystring-es3/LICENSE",
-    "version": "bundled (next@16.5.1)",
+    "version": "bundled (next@16.5.3)",
     "license": "",
     "status": "pass",
-    "reason": "Next.js@16.5.1 내장 querystring-es3의 package.json에 license 필드가 누락되어 있으나, 동봉된 LICENSE 원문이 표준 MIT 라이선스(Copyright 2012 Irakli Gozalishvili)임을 확인했습니다.",
-    "source": "https://github.com/vercel/next.js/blob/22ab07987c4de8e903097dd651c3a8ee99816a2a/packages/next/src/compiled/querystring-es3/LICENSE",
+    "reason": "Next.js@16.5.3 내장 querystring-es3의 package.json에 license 필드가 누락되어 있으나, 동봉된 LICENSE 원문이 표준 MIT 라이선스(Copyright 2012 Irakli Gozalishvili)임을 확인했습니다.",
+    "source": "https://github.com/vercel/next.js/blob/975316f40fa35190800c810527eeeeba42f09310/packages/next/src/compiled/querystring-es3/LICENSE",
     "reviewedBy": "Codex",
-    "reviewedAt": "2026-12-11"
+    "reviewedAt": "2026-12-21"
   },
   {
     "name": "next/react-builtin",
     "location": "node_modules/next/dist/compiled/react/LICENSE",
-    "version": "bundled (next@16.5.1)",
+    "version": "bundled (next@16.5.3)",
     "license": "",
     "status": "pass",
-    "reason": "Next.js@16.5.1 내장 react-builtin의 package.json에 license 필드가 누락되어 있으나, 동봉된 LICENSE 원문이 표준 MIT 라이선스(Copyright Meta Platforms, Inc. and affiliates.)임을 확인했습니다.",
-    "source": "https://github.com/vercel/next.js/blob/22ab07987c4de8e903097dd651c3a8ee99816a2a/packages/next/src/compiled/react/LICENSE",
+    "reason": "Next.js@16.5.3 내장 react-builtin의 package.json에 license 필드가 누락되어 있으나, 동봉된 LICENSE 원문이 표준 MIT 라이선스(Copyright Meta Platforms, Inc. and affiliates.)임을 확인했습니다.",
+    "source": "https://github.com/vercel/next.js/blob/975316f40fa35190800c810527eeeeba42f09310/packages/next/src/compiled/react/LICENSE",
     "reviewedBy": "Codex",
-    "reviewedAt": "2026-12-11"
+    "reviewedAt": "2026-12-21"
   },
   {
     "name": "next/react-dom-builtin",
     "location": "node_modules/next/dist/compiled/react-dom/LICENSE",
-    "version": "bundled (next@16.5.1)",
+    "version": "bundled (next@16.5.3)",
     "license": "",
     "status": "pass",
-    "reason": "Next.js@16.5.1 내장 react-dom-builtin의 package.json에 license 필드가 누락되어 있으나, 동봉된 LICENSE 원문이 표준 MIT 라이선스(Copyright Meta Platforms, Inc. and affiliates.)임을 확인했습니다.",
-    "source": "https://github.com/vercel/next.js/blob/22ab07987c4de8e903097dd651c3a8ee99816a2a/packages/next/src/compiled/react-dom/LICENSE",
+    "reason": "Next.js@16.5.3 내장 react-dom-builtin의 package.json에 license 필드가 누락되어 있으나, 동봉된 LICENSE 원문이 표준 MIT 라이선스(Copyright Meta Platforms, Inc. and affiliates.)임을 확인했습니다.",
+    "source": "https://github.com/vercel/next.js/blob/975316f40fa35190800c810527eeeeba42f09310/packages/next/src/compiled/react-dom/LICENSE",
     "reviewedBy": "Codex",
-    "reviewedAt": "2026-12-11"
+    "reviewedAt": "2026-12-21"
   },
   {
     "name": "next/react-dom-experimental-builtin",
     "location": "node_modules/next/dist/compiled/react-dom-experimental/LICENSE",
-    "version": "bundled (next@16.5.1)",
+    "version": "bundled (next@16.5.3)",
     "license": "",
     "status": "pass",
-    "reason": "Next.js@16.5.1 내장 react-dom-experimental-builtin의 package.json에 license 필드가 누락되어 있으나, 동봉된 LICENSE 원문이 표준 MIT 라이선스(Copyright Meta Platforms, Inc. and affiliates.)임을 확인했습니다.",
-    "source": "https://github.com/vercel/next.js/blob/22ab07987c4de8e903097dd651c3a8ee99816a2a/packages/next/src/compiled/react-dom-experimental/LICENSE",
+    "reason": "Next.js@16.5.3 내장 react-dom-experimental-builtin의 package.json에 license 필드가 누락되어 있으나, 동봉된 LICENSE 원문이 표준 MIT 라이선스(Copyright Meta Platforms, Inc. and affiliates.)임을 확인했습니다.",
+    "source": "https://github.com/vercel/next.js/blob/975316f40fa35190800c810527eeeeba42f09310/packages/next/src/compiled/react-dom-experimental/LICENSE",
     "reviewedBy": "Codex",
-    "reviewedAt": "2026-12-11"
+    "reviewedAt": "2026-12-21"
   },
   {
     "name": "next/react-experimental-builtin",
     "location": "node_modules/next/dist/compiled/react-experimental/LICENSE",
-    "version": "bundled (next@16.5.1)",
+    "version": "bundled (next@16.5.3)",
     "license": "",
     "status": "pass",
-    "reason": "Next.js@16.5.1 내장 react-experimental-builtin의 package.json에 license 필드가 누락되어 있으나, 동봉된 LICENSE 원문이 표준 MIT 라이선스(Copyright Meta Platforms, Inc. and affiliates.)임을 확인했습니다.",
-    "source": "https://github.com/vercel/next.js/blob/22ab07987c4de8e903097dd651c3a8ee99816a2a/packages/next/src/compiled/react-experimental/LICENSE",
+    "reason": "Next.js@16.5.3 내장 react-experimental-builtin의 package.json에 license 필드가 누락되어 있으나, 동봉된 LICENSE 원문이 표준 MIT 라이선스(Copyright Meta Platforms, Inc. and affiliates.)임을 확인했습니다.",
+    "source": "https://github.com/vercel/next.js/blob/975316f40fa35190800c810527eeeeba42f09310/packages/next/src/compiled/react-experimental/LICENSE",
     "reviewedBy": "Codex",
-    "reviewedAt": "2026-12-11"
+    "reviewedAt": "2026-12-21"
   },
   {
     "name": "next/react-server-dom-turbopack-builtin",
     "location": "node_modules/next/dist/compiled/react-server-dom-turbopack/LICENSE",
-    "version": "bundled (next@16.5.1)",
+    "version": "bundled (next@16.5.3)",
     "license": "",
     "status": "pass",
-    "reason": "Next.js@16.5.1 내장 react-server-dom-turbopack-builtin의 package.json에 license 필드가 누락되어 있으나, 동봉된 LICENSE 원문이 표준 MIT 라이선스(Copyright Meta Platforms, Inc. and affiliates.)임을 확인했습니다.",
-    "source": "https://github.com/vercel/next.js/blob/22ab07987c4de8e903097dd651c3a8ee99816a2a/packages/next/src/compiled/react-server-dom-turbopack/LICENSE",
+    "reason": "Next.js@16.5.3 내장 react-server-dom-turbopack-builtin의 package.json에 license 필드가 누락되어 있으나, 동봉된 LICENSE 원문이 표준 MIT 라이선스(Copyright Meta Platforms, Inc. and affiliates.)임을 확인했습니다.",
+    "source": "https://github.com/vercel/next.js/blob/975316f40fa35190800c810527eeeeba42f09310/packages/next/src/compiled/react-server-dom-turbopack/LICENSE",
     "reviewedBy": "Codex",
-    "reviewedAt": "2026-12-11"
+    "reviewedAt": "2026-12-21"
   },
   {
     "name": "next/react-server-dom-turbopack-experimental-builtin",
     "location": "node_modules/next/dist/compiled/react-server-dom-turbopack-experimental/LICENSE",
-    "version": "bundled (next@16.5.1)",
+    "version": "bundled (next@16.5.3)",
     "license": "",
     "status": "pass",
-    "reason": "Next.js@16.5.1 내장 react-server-dom-turbopack-experimental-builtin의 package.json에 license 필드가 누락되어 있으나, 동봉된 LICENSE 원문이 표준 MIT 라이선스(Copyright Meta Platforms, Inc. and affiliates.)임을 확인했습니다.",
-    "source": "https://github.com/vercel/next.js/blob/22ab07987c4de8e903097dd651c3a8ee99816a2a/packages/next/src/compiled/react-server-dom-turbopack-experimental/LICENSE",
+    "reason": "Next.js@16.5.3 내장 react-server-dom-turbopack-experimental-builtin의 package.json에 license 필드가 누락되어 있으나, 동봉된 LICENSE 원문이 표준 MIT 라이선스(Copyright Meta Platforms, Inc. and affiliates.)임을 확인했습니다.",
+    "source": "https://github.com/vercel/next.js/blob/975316f40fa35190800c810527eeeeba42f09310/packages/next/src/compiled/react-server-dom-turbopack-experimental/LICENSE",
     "reviewedBy": "Codex",
-    "reviewedAt": "2026-12-11"
+    "reviewedAt": "2026-12-21"
   },
   {
     "name": "next/react-server-dom-webpack-builtin",
     "location": "node_modules/next/dist/compiled/react-server-dom-webpack/LICENSE",
-    "version": "bundled (next@16.5.1)",
+    "version": "bundled (next@16.5.3)",
     "license": "",
     "status": "pass",
-    "reason": "Next.js@16.5.1 내장 react-server-dom-webpack-builtin의 package.json에 license 필드가 누락되어 있으나, 동봉된 LICENSE 원문이 표준 MIT 라이선스(Copyright Meta Platforms, Inc. and affiliates.)임을 확인했습니다.",
-    "source": "https://github.com/vercel/next.js/blob/22ab07987c4de8e903097dd651c3a8ee99816a2a/packages/next/src/compiled/react-server-dom-webpack/LICENSE",
+    "reason": "Next.js@16.5.3 내장 react-server-dom-webpack-builtin의 package.json에 license 필드가 누락되어 있으나, 동봉된 LICENSE 원문이 표준 MIT 라이선스(Copyright Meta Platforms, Inc. and affiliates.)임을 확인했습니다.",
+    "source": "https://github.com/vercel/next.js/blob/975316f40fa35190800c810527eeeeba42f09310/packages/next/src/compiled/react-server-dom-webpack/LICENSE",
     "reviewedBy": "Codex",
-    "reviewedAt": "2026-12-11"
+    "reviewedAt": "2026-12-21"
   },
   {
     "name": "next/react-server-dom-webpack-experimental-builtin",
     "location": "node_modules/next/dist/compiled/react-server-dom-webpack-experimental/LICENSE",
-    "version": "bundled (next@16.5.1)",
+    "version": "bundled (next@16.5.3)",
     "license": "",
     "status": "pass",
-    "reason": "Next.js@16.5.1 내장 react-server-dom-webpack-experimental-builtin의 package.json에 license 필드가 누락되어 있으나, 동봉된 LICENSE 원문이 표준 MIT 라이선스(Copyright Meta Platforms, Inc. and affiliates.)임을 확인했습니다.",
-    "source": "https://github.com/vercel/next.js/blob/22ab07987c4de8e903097dd651c3a8ee99816a2a/packages/next/src/compiled/react-server-dom-webpack-experimental/LICENSE",
+    "reason": "Next.js@16.5.3 내장 react-server-dom-webpack-experimental-builtin의 package.json에 license 필드가 누락되어 있으나, 동봉된 LICENSE 원문이 표준 MIT 라이선스(Copyright Meta Platforms, Inc. and affiliates.)임을 확인했습니다.",
+    "source": "https://github.com/vercel/next.js/blob/975316f40fa35190800c810527eeeeba42f09310/packages/next/src/compiled/react-server-dom-webpack-experimental/LICENSE",
     "reviewedBy": "Codex",
-    "reviewedAt": "2026-12-11"
+    "reviewedAt": "2026-12-21"
   },
   {
     "name": "next/scheduler-builtin",
     "location": "node_modules/next/dist/compiled/scheduler/LICENSE",
-    "version": "bundled (next@16.5.1)",
+    "version": "bundled (next@16.5.3)",
     "license": "",
     "status": "pass",
-    "reason": "Next.js@16.5.1 내장 scheduler-builtin의 package.json에 license 필드가 누락되어 있으나, 동봉된 LICENSE 원문이 표준 MIT 라이선스(Copyright Meta Platforms, Inc. and affiliates.)임을 확인했습니다.",
-    "source": "https://github.com/vercel/next.js/blob/22ab07987c4de8e903097dd651c3a8ee99816a2a/packages/next/src/compiled/scheduler/LICENSE",
+    "reason": "Next.js@16.5.3 내장 scheduler-builtin의 package.json에 license 필드가 누락되어 있으나, 동봉된 LICENSE 원문이 표준 MIT 라이선스(Copyright Meta Platforms, Inc. and affiliates.)임을 확인했습니다.",
+    "source": "https://github.com/vercel/next.js/blob/975316f40fa35190800c810527eeeeba42f09310/packages/next/src/compiled/scheduler/LICENSE",
     "reviewedBy": "Codex",
-    "reviewedAt": "2026-12-11"
+    "reviewedAt": "2026-12-21"
   },
   {
     "name": "next/scheduler-experimental-builtin",
     "location": "node_modules/next/dist/compiled/scheduler-experimental/LICENSE",
-    "version": "bundled (next@16.5.1)",
+    "version": "bundled (next@16.5.3)",
     "license": "",
     "status": "pass",
-    "reason": "Next.js@16.5.1 내장 scheduler-experimental-builtin의 package.json에 license 필드가 누락되어 있으나, 동봉된 LICENSE 원문이 표준 MIT 라이선스(Copyright Meta Platforms, Inc. and affiliates.)임을 확인했습니다.",
-    "source": "https://github.com/vercel/next.js/blob/22ab07987c4de8e903097dd651c3a8ee99816a2a/packages/next/src/compiled/scheduler-experimental/LICENSE",
+    "reason": "Next.js@16.5.3 내장 scheduler-experimental-builtin의 package.json에 license 필드가 누락되어 있으나, 동봉된 LICENSE 원문이 표준 MIT 라이선스(Copyright Meta Platforms, Inc. and affiliates.)임을 확인했습니다.",
+    "source": "https://github.com/vercel/next.js/blob/975316f40fa35190800c810527eeeeba42f09310/packages/next/src/compiled/scheduler-experimental/LICENSE",
     "reviewedBy": "Codex",
-    "reviewedAt": "2026-12-11"
+    "reviewedAt": "2026-12-21"
   }
 ]
