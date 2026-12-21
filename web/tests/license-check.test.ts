@@ -64,6 +64,31 @@ describe("AGPL compatibility policy", () => {
       });
     }
   });
+  it("records pinned provenance for both notices shipped in the Rolldown WASM binding", async () => {
+    const [lock, reviews, evidence] = await Promise.all(
+      ["package-lock.json", "scripts/optional-license-upstreams.json", "scripts/optional-license-evidence.json"]
+        .map(async (file) => JSON.parse(await readFile(new URL(`../${file}`, import.meta.url), "utf8"))),
+    );
+    const name = "@rolldown/binding-wasm32-wasi";
+    const location = `node_modules/${name}`;
+    const { version } = lock.packages[location];
+    const review = reviews.find((item: { name?: string; version: string }) => item.name === name && item.version === version);
+    expect(review).toMatchObject({
+      verifyShippedNotice: true,
+      releaseEvidence: `https://api.github.com/repos/rolldown/rolldown/git/ref/tags/v${version}`,
+    });
+    const files = ["LICENSE", "THIRD-PARTY-LICENSE"].map((file) => {
+      const source = review.sources.find((url: string) => path.posix.basename(url) === file);
+      expect(source).toMatch(/^https:\/\/raw\.githubusercontent\.com\/rolldown\/rolldown\/[a-f0-9]{40}\//);
+      const sha256 = review.sourceSha256[source];
+      expect(sha256).toMatch(/^[a-f0-9]{64}$/);
+      return { file, source, sha256 };
+    });
+    expect(evidence.find((item: { location: string }) => item.location === location)).toMatchObject({
+      upstreamReview: review,
+      files: expect.arrayContaining(files),
+    });
+  });
   it("keeps HEIC/runtime reviews visible and requires all other dependencies to pass", async () => {
     const reviews = JSON.parse(await readFile(new URL("../scripts/license-reviews.json", import.meta.url), "utf8"));
     const entries = await collectLicenses();

@@ -50,10 +50,15 @@ async function main() {
       await writeFile(archive, data);
       const metadata = JSON.parse(tar(["-xOzf", archive, "package/package.json"]));
       if (metadata.name !== name || metadata.version !== info.version || metadata.license !== info.license) throw new Error(`Archive metadata mismatch: ${location}`);
-      // Match the collector's top-level notice scope; never extract binaries or
-      // execute lifecycle scripts. Keep all shipped top-level notice files.
+      // Include notices required by the pinned review even when their names
+      // fall outside the collector's usual top-level notice patterns.
+      const requiredMembers = upstream?.verifyShippedNotice
+        ? upstream.sources.map((source) => `package/${path.posix.basename(source)}`)
+        : [];
       const listing = tar(["-tzf", archive]).split("\n");
-      const members = listing.filter((file) => /^package\/(licen[sc]e|copying|notice|copyright)([.-][^/]*)?$/i.test(file)).sort();
+      const members = listing.filter((file) =>
+        requiredMembers.includes(file) || /^package\/(licen[sc]e|copying|notice|copyright)([.-][^/]*)?$/i.test(file)
+      ).sort();
       // sharp-libvips ships its original third-party licensing table in README,
       // rather than a standalone LICENSE. Preserve the whole file, not a
       // substituted builder-repository license (which is Apache, not LGPL).

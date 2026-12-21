@@ -14,6 +14,24 @@
     "reviewedAt": "2026-12-21"
   },
   {
+    "name": "@rolldown/binding-wasm32-wasi",
+    "version": "1.5.1",
+    "license": "MIT",
+    "releaseEvidence": "https://api.github.com/repos/rolldown/rolldown/git/ref/tags/v1.5.1",
+    "sources": [
+      "https://raw.githubusercontent.com/rolldown/rolldown/c2591e1ce0bcc1ec828fbdbbba338429e0c7b2c7/LICENSE",
+      "https://raw.githubusercontent.com/rolldown/rolldown/c2591e1ce0bcc1ec828fbdbbba338429e0c7b2c7/THIRD-PARTY-LICENSE"
+    ],
+    "sourceSha256": {
+      "https://raw.githubusercontent.com/rolldown/rolldown/c2591e1ce0bcc1ec828fbdbbba338429e0c7b2c7/LICENSE": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734",
+      "https://raw.githubusercontent.com/rolldown/rolldown/c2591e1ce0bcc1ec828fbdbbba338429e0c7b2c7/THIRD-PARTY-LICENSE": "06ca95d152cebd84d9b67ca6db331a35918fc6a4958f7fb4c6f235a86f74f8e0"
+    },
+    "verifyShippedNotice": true,
+    "reason": "The v1.5.1 tag resolves to the pinned Rolldown commit. Its MIT license and third-party notice match the files shipped in the integrity-verified WASM binding archive.",
+    "reviewedBy": "Codex",
+    "reviewedAt": "2026-12-21"
+  },
+  {
     "namePrefix": "@rolldown/binding-",
     "version": "1.5.1",
     "license": "MIT",
